@@ -1,0 +1,24 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "biomeswevegone:oddion.ambient"
+		},
+		{
+			"weight": 1.0,
+			"key": "biomeswevegone:oddion.die"
+		},
+		{
+			"weight": 1.0,
+			"key": "biomeswevegone:oddion.happy"
+		},
+		{
+			"weight": 1.0,
+			"key": "biomeswevegone:oddion.hurt"
+		},
+		{
+			"weight": 1.0,
+			"key": "biomeswevegone:soul_fruit.wail"
+		}
+	]
+}

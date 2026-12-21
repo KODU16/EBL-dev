@@ -1,0 +1,1540 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "tropicraft:acai_vine"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:air_compressor"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:anemone"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_bat_boy"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_enigma"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_headinator"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_horn_monkey"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_invader"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_mojo"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_oblongatron"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_screw_attack"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_square_horn"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_square_zord"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_the_brain"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_the_heart"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_mask_warthog"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:azurite_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:azurite_gem"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:azurite_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_boardwalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_bowl"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_bundle"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_chest"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_flower_pot"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_item_frame"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_ladder"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_mug"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_spear"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_stick"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:black_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:black_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:black_mangrove_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:black_mangrove_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:black_mangrove_propagule"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:black_mangrove_roots"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:black_mangrove_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:black_pearl"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:black_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:blow_gun"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:blue_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:blue_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:blue_flowering_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:blue_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bromeliad"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:brown_basilisk_lizard_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:brown_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:brown_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:brown_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:canna"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:chunk"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:chunk_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:chunk_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:chunk_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:chunk_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:chunk_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:cocktail"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:coconut"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:coconut_chunk"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:coffee_berry"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:commelina_diffusa"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:cooked_fish"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:cooked_frog_leg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:cooked_ray"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:cool_shades"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:coral_sand"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:cowktail_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:crocosmia"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:croton"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:cubera_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:cyan_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:cyan_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:cyan_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:dagger"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:dolphin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:dracaena"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:dried_plantains"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:drink_mixer"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:duckweed"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eagle_ray_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eel_grass"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eel_grass_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eih_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eudialyte_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eudialyte_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eudialyte_gem"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eudialyte_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eudialyte_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eudialyte_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eudialyte_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eudialyte_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:exploding_coconut"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:failgull_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:fern_seagrass"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:fern_seagrass_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:fiddler_crab_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:fire_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:fire_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:fire_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:fire_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:fishing_net"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:flowering_eel_grass"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:flowering_lily_pad"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:foamy_sand"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:foliage"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:fresh_marlin"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:frog_leg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:frox_conch"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:fruit_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:gibnut_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:grapefruit"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:grapefruit_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:grapefruit_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:gray_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:gray_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:gray_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:green_basilisk_lizard_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:green_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:green_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:green_plantain"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:green_plantain_bunch"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:green_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:hammerhead_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:hummingbird_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:iguana_leather"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:iguana_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:iris"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:jaguar_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:jocote"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:jocote_branch"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:jocote_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:jocote_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:jocote_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:kapok_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:koa_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:large_bongo_drum"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:lemon"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:lemon_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:lemon_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:light_blue_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:light_blue_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:light_blue_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:light_gray_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:light_gray_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:light_gray_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:light_mangrove_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:light_mangrove_roots"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:light_mangrove_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:lime"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:lime_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:lime_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:lime_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:lime_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:lime_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:love_tropics_shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:magenta_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:magenta_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:magenta_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:magic_mushroom"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_boardwalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_nut"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mahogany_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:man_o_war_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:manatee_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:manganese_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:manganese_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:manganese_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mangrove_boardwalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mangrove_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mangrove_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mangrove_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mangrove_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mangrove_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mangrove_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mangrove_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mangrove_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mangrove_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mangrove_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:marlin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:matted_eel_grass"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:matted_fern_seagrass"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:matted_noodle_seagrass"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:matted_sickle_seagrass"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:medium_bongo_drum"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mineral_sand"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mofongo"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mohogany_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mud"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mud_with_pianguas"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:music_disc_buried_treasure"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:music_disc_eastern_isles"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:music_disc_low_tide"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:music_disc_summering"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:music_disc_the_tribe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:music_disc_trade_winds"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:nigel_stache"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:noodle_seagrass"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:noodle_seagrass_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:orange"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:orange_anthurium"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:orange_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:orange_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:orange_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:orange_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:orange_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:orchid"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:pab_shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:packed_purified_sand"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_boardwalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_planks"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:palm_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:papaya"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:papaya_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:papaya_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:papaya_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:papaya_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:papyrus_canary_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:papyrus_gonolek_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:passionfruit"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:passionfruit_vine"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:pathos"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:pianguas"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:pineapple"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:pineapple_cubes"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:pink_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:pink_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:pink_pony_bottle"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:pink_scuba_flippers"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:pink_scuba_goggles"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:pink_scuba_harness"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:pink_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:piranha_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:piranha_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:plantain_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:plantain_sapling"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:plantain_stem"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:poison_frog_skin"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:purified_sand"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:purple_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:purple_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:purple_flowering_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:purple_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:raw_coffee_bean"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:raw_fish"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:raw_ray"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:red_anthurium"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:red_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:red_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:red_flowering_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:red_mangrove_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:red_mangrove_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:red_mangrove_propagule"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:red_mangrove_roots"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:red_mangrove_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:red_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:reeds"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:roasted_coffee_bean"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:rube_nautilus"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:sardine_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:sardine_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:scale"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:scale_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:scale_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:scale_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:scale_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:sea_turtle_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:sea_urchin_roe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:sea_urchin_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:seahorse_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:seared_marlin"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:shaka_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:shaka_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:shaka_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:shoebill_stork_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:sickle_seagrass"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:sickle_seagrass_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:sifter"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:slender_harvest_mouse_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:small_bongo_drum"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:small_golden_leather_fern"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:solonox_shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:spider_monkey_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:starfish"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:starfish_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:stripped_mangrove_log"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:stripped_mangrove_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tall_mangrove_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tall_mangrove_propagule"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tapir_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tea_mangrove_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tea_mangrove_propagule"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:thatch_bundle"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:thatch_button"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:thatch_door"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:thatch_fence"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:thatch_fence_gate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:thatch_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:thatch_sign"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:thatch_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:thatch_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:thatch_stairs_fuzzy"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:thatch_trapdoor"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tiki_torch"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:toasted_nori"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:toucan_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tree_frog_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tropi_spider_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tropibee_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tropical_fern"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tropical_fertilizer"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tropical_fish_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tropical_fish_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tropicreeper_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tropiskelly_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:turtle_shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:v_monkey_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:volcanic_sand"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:water_wand"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:white_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:white_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:white_collared_oliveback_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:white_flowering_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:white_lipped_peccary_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:white_pearl"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:white_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:white_winged_warbler_spawn_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:yellow_beach_float"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:yellow_chair"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:yellow_flowering_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:yellow_plantain"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:yellow_plantain_bunch"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:yellow_pony_bottle"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:yellow_scuba_flippers"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:yellow_scuba_goggles"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:yellow_scuba_harness"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:yellow_umbrella"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zircon_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zircon_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zircon_gem"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zircon_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zircon_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zircon_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zircon_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zircon_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zirconium_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zirconium_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zirconium_gem"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zirconium_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zirconium_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zirconium_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:zirconium_sword"
+		}
+	]
+}

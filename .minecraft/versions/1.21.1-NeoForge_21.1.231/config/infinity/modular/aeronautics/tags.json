@@ -1,0 +1,36 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "aeronautics:airtight"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:levitite"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:levitite_adjacent_catalyzer"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:levitite_adjacent_soul_catalyzer"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:levitite_breakable"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:levitite_catalyzer"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:levitite_soul_catalyzer"
+		}
+	]
+}

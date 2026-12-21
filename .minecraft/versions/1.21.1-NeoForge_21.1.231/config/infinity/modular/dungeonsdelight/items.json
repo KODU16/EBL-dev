@@ -1,0 +1,16 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "dungeonsdelight:stained_scrap_railing"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeonsdelight:wormwood_pickets"
+		},
+		{
+			"weight": 1.0,
+			"key": "dungeonsdelight:wormwood_trellis"
+		}
+	]
+}

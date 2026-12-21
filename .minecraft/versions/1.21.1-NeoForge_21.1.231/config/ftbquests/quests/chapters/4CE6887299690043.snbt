@@ -1,0 +1,225 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4CE6887299690043"
+	group: "6B4E7D8D7FD6E8D2"
+	id: "4CE6887299690043"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4FB3982D4F578CCE"]
+			id: "2B2E40EC9A8281BB"
+			tasks: [{
+				id: "35454DAADEF12959"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B2E40EC9A8281BB"]
+			id: "4E0E694F977F44C9"
+			rewards: [{
+				id: "5D705D25AB776614"
+				item: {
+					count: 1
+					id: "gtceu:rubber_sapling"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3E236CF7B30124B3"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(gtceu:crafting_tools/wrench)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2B2E40EC9A8281BB"]
+			id: "705CF979469BEB2D"
+			rewards: [{
+				id: "5FC3EEF30A8A9D34"
+				item: {
+					components: {
+						"patchouli:book": "vsie:vsie_manual"
+					}
+					count: 1
+					id: "patchouli:guide_book"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "71D14310AB66F6A2"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["705CF979469BEB2D"]
+			icon: {
+				id: "vsie:small_energy_battery"
+			}
+			id: "396D375BA70F3E71"
+			rewards: [
+				{
+					id: "3C6242FF802C84B8"
+					item: {
+						components: {
+							"gtceu:fluid_content": {
+								amount: 512000
+								id: "vsie:dtfuel"
+							}
+						}
+						count: 1
+						id: "gtceu:tungsten_steel_fluid_cell"
+					}
+					type: "item"
+				}
+				{
+					id: "375DF1C5EDA727A5"
+					item: {
+						components: {
+							"mekanism:items": {
+								items: [{
+									components: {
+										"createbigcannons:projectile": [{
+											item: {
+												count: 1
+												id: "cbcmodernwarfare:hvap_autocannon_round"
+											}
+											slot: 0
+										}]
+									}
+									count: 4096
+									id: "createbigcannons:autocannon_cartridge"
+								}]
+							}
+						}
+						count: 1
+						id: "mekanism:basic_bin"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0833961BB3E0D868"
+					item: {
+						components: {
+							"mekanism:energy": {
+								energy_containers: [L;1000000L]
+							}
+						}
+						count: 1
+						id: "mekanism:energy_tablet"
+					}
+					type: "item"
+				}
+				{
+					id: "242B8343ADAF4A71"
+					item: {
+						components: {
+							"minecraft:custom_data": {
+								ally: "EAS"
+								enemy: "XIR"
+							}
+						}
+						count: 1
+						id: "vsie:iff"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "41CC9F144F50D19E"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["396D375BA70F3E71"]
+			id: "6BECEBFA3AABADE6"
+			rewards: [{
+				id: "363D37BAD047B05C"
+				item: {
+					count: 1
+					id: "createpropulsion:turpentine_bucket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "65053A4D2EDA166D"
+				item: { count: 1, id: "createpropulsion:thruster" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["396D375BA70F3E71"]
+			id: "1445C9BAF4CF5BDA"
+			tasks: [{
+				dimension: "deepspace:space"
+				id: "51E387EEB45D07AB"
+				type: "dimension"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1445C9BAF4CF5BDA"]
+			id: "0A3692C89AE96186"
+			tasks: [{
+				id: "2863B9FC42018D7D"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A3692C89AE96186"]
+			id: "4C4645C639FE3440"
+			tasks: [{
+				id: "21B3E20794618E44"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1445C9BAF4CF5BDA"]
+			id: "1FE54F726F4B8505"
+			tasks: [{
+				id: "47355BA9B0BABAA5"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1445C9BAF4CF5BDA"]
+			id: "23AFF9724F43AC2A"
+			tasks: [{
+				id: "7B83441D8C05F9DF"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0A3692C89AE96186"]
+			id: "644B4D6D70585E71"
+			tasks: [{
+				id: "35AF8441B7028052"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+	]
+}

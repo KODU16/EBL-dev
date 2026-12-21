@@ -1,0 +1,40 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "tropicraft:birds_like_to_stand_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bongos"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:branches"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:carver_replaceables"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:mud"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:overworld_flowers"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:rainforest_flowers"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:roots"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:tropics_flowers"
+		}
+	]
+}

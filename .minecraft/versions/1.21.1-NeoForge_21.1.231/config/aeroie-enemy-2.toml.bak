@@ -1,0 +1,2 @@
+# Temporarily bypass enemy AI avoidance for TPS comparison; other enemy functions stay enabled.
+avoidanceEnabled = false

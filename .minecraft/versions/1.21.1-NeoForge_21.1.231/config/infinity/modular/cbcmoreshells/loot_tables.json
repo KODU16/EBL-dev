@@ -1,0 +1,1215 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/ammo_rack"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/antiblast_panel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/ap_super_heavy_shot"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/apbc_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/apbc_shot"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/apfsds_shot"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/aphe_bomb"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/aphe_bouncing_bomb"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/aphe_loitering_rocket"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/aphe_rocket"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/baguette_shot"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/brass_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/brass_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/brass_dual_cannon_charger"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/brass_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/brass_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/brass_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/brass_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/bronze_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/bronze_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/bronze_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/cast_iron_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/cast_iron_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/cast_iron_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/command_deployer"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/command_displayer"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/depth_charge"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/dual_aphe_rocket"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/dual_he_rocket"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/early_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/extended_antiair_he_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/extended_ap_shot"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/gambler_medium_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/he_bomb"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/he_bouncing_bomb"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/he_loitering_rocket"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/he_rocket"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/hesh_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/highspeed_long_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/highspeed_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/incendiary_he_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/inferior_he_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_brass_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_brass_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_brass_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_brass_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_brass_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_brass_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_slate_alloy_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_slate_alloy_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_slate_alloy_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_steel_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_steel_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_steel_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_steel_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_steel_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/large_steel_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/light_high_speed_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/long_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/loot_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/medium_range_deepwater_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/medium_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/military_slate_alloy_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/military_slate_alloy_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/military_slate_alloy_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/military_slate_alloy_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/military_slate_alloy_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/military_slate_alloy_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/nether_steel_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/nether_steel_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/nether_steel_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/nethersteel_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/normal_antiair_he_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/normal_ap_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/normal_ap_shot"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/normal_apbc_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/normal_he_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/normal_incendiary_he_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/normal_sap_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/primary_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/racked_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/reductive_highspeed_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/reductive_long_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/reductive_medium_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/reinforced_long_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/reinforced_medium_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/reinforced_reductive_medium_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/reinforced_reductive_short_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/reinforced_short_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/rosequartz_brass_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/rosequartz_brass_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/rosequartz_brass_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/sap_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/short_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/slate_alloy_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/slate_alloy_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/slate_alloy_dual_cannon_charger"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/slate_alloy_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/slate_alloy_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/slate_alloy_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/slate_alloy_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/slow_long_range_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_ammo_rack"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_dual_cannon_charger"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_projectile_rack_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_projectile_rack_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_torpedo_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_torpedo_tube_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/steel_torpedo_tube_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/torpedo_detection_device"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/tough_steel_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/tough_steel_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/tough_steel_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/ultraspeed_torpedo"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_brass_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_brass_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_brass_dual_cannon_charger"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_brass_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_brass_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_brass_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_brass_single_cannon_chamber_shielded"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_brass_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_bronze_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_bronze_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_bronze_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_cast_iron_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_cast_iron_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_cast_iron_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_military_slate_alloy_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_military_slate_alloy_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_military_slate_alloy_dual_cannon_chamber_shielded"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_military_slate_alloy_dual_cannon_charger"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_military_slate_alloy_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_military_slate_alloy_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_military_slate_alloy_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_military_slate_alloy_single_cannon_chamber_shielded"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_military_slate_alloy_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_nether_steel_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_nether_steel_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_nether_steel_dual_cannon_charger"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_nether_steel_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_rosequartz_brass_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_rosequartz_brass_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_rosequartz_brass_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_slate_alloy_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_slate_alloy_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_slate_alloy_dual_cannon_chamber_shielded"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_slate_alloy_dual_cannon_charger"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_slate_alloy_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_slate_alloy_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_slate_alloy_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_slate_alloy_single_cannon_chamber_shielded"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_slate_alloy_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_steel_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_steel_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_steel_dual_cannon_charger"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_steel_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_steel_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_steel_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_steel_single_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_tough_steel_dual_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_tough_steel_dual_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_tough_steel_dual_cannon_quickfiring_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_tough_steel_single_cannon_barrel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_tough_steel_single_cannon_chamber"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_tough_steel_single_cannon_chamber_shielded"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbcmoreshells:blocks/wide_tough_steel_single_cannon_quickfiring_breech"
+		}
+	]
+}

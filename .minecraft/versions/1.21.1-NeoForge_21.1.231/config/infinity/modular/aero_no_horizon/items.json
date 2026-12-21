@@ -1,0 +1,76 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:horn"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:large_phys_track"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:large_simple_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:large_simple_wheel_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:large_suspension_track"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:med_phys_track"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:med_simple_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:med_simple_wheel_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:med_suspension_track"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:oleo_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:phys_track"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:simple_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:simple_wheel_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:small_simple_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:small_simple_wheel_part"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:suspension_track"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:track_level_controller"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:track_tool_kit"
+		}
+	]
+}

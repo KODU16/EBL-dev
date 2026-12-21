@@ -1,0 +1,20 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "sable_schematic_api:blueprint/build_denied"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable_schematic_api:blueprint/full_nbt_load"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable_schematic_api:blueprint/no_nbt_load"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable_schematic_api:blueprint/sanitized_nbt_load"
+		}
+	]
+}

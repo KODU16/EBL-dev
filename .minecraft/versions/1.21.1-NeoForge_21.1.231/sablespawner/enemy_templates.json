@@ -1,0 +1,148 @@
+{
+  "dimensions": [
+    "deepspace:space"
+  ],
+  "entry_protection_seconds": 30,
+  "templates": [
+    {
+      "id": "level_1_1f",
+      "levels": [
+        1
+      ],
+      "protection_seconds": 180,
+      "members": [
+        {
+          "pack": "ebl_xir_f_deepspace",
+          "property": "xir_f",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "level_1_1m",
+      "levels": [
+        1
+      ],
+      "protection_seconds": 180,
+      "members": [
+        {
+          "pack": "ebl_xir_m_deepspace",
+          "property": "xir_m",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "level_1_1n",
+      "levels": [
+        1
+      ],
+      "protection_seconds": 180,
+      "members": [
+        {
+          "pack": "ebl_xir_n_deepspace",
+          "property": "xir_n",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "level_1_1t",
+      "levels": [
+        1
+      ],
+      "protection_seconds": 180,
+      "members": [
+        {
+          "pack": "ebl_xir_t_deepspace",
+          "property": "xir_t",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "level_2_2f",
+      "levels": [
+        2
+      ],
+      "protection_seconds": 300,
+      "members": [
+        {
+          "pack": "ebl_xir_f_deepspace",
+          "property": "xir_f",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "level_2_2m",
+      "levels": [
+        2
+      ],
+      "protection_seconds": 300,
+      "members": [
+        {
+          "pack": "ebl_xir_m_deepspace",
+          "property": "xir_m",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "level_2_2n",
+      "levels": [
+        2
+      ],
+      "protection_seconds": 300,
+      "members": [
+        {
+          "pack": "ebl_xir_n_deepspace",
+          "property": "xir_n",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "level_2_2t",
+      "levels": [
+        2
+      ],
+      "protection_seconds": 300,
+      "members": [
+        {
+          "pack": "ebl_xir_t_deepspace",
+          "property": "xir_t",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "level_2_1p",
+      "levels": [
+        2
+      ],
+      "protection_seconds": 300,
+      "members": [
+        {
+          "pack": "ebl_xir_p_deepspace",
+          "property": "xir_p",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "level_3_1h",
+      "levels": [
+        3
+      ],
+      "protection_seconds": 420,
+      "members": [
+        {
+          "pack": "ebl_xir_h_deepspace",
+          "property": "xir_h",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

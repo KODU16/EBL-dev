@@ -1,0 +1,11 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "create_tweaked_controllers:blocks/tweaked_lectern_controller"
+		}
+	]
+}

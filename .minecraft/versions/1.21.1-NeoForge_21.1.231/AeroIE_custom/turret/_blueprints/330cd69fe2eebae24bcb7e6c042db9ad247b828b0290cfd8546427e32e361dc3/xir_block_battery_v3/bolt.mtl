@@ -1,0 +1,4 @@
+newmtl bolt
+# aeroie_emissive true
+Kd 1 1 1
+map_Kd bolt.png

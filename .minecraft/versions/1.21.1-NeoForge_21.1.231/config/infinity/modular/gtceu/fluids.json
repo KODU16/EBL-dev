@@ -1,0 +1,46 @@
+{
+	"elements": [
+		{
+			"data": {
+				"fluidName": "gtceu:creosote"
+			},
+			"weight": 1.0,
+			"key": "gtceu:creosote"
+		},
+		{
+			"data": {
+				"fluidName": "gtceu:heavy_oil"
+			},
+			"weight": 1.0,
+			"key": "gtceu:heavy_oil"
+		},
+		{
+			"data": {
+				"fluidName": "gtceu:light_oil"
+			},
+			"weight": 1.0,
+			"key": "gtceu:light_oil"
+		},
+		{
+			"data": {
+				"fluidName": "gtceu:natural_gas"
+			},
+			"weight": 1.0,
+			"key": "gtceu:natural_gas"
+		},
+		{
+			"data": {
+				"fluidName": "gtceu:oil"
+			},
+			"weight": 1.0,
+			"key": "gtceu:oil"
+		},
+		{
+			"data": {
+				"fluidName": "gtceu:raw_oil"
+			},
+			"weight": 1.0,
+			"key": "gtceu:raw_oil"
+		}
+	]
+}

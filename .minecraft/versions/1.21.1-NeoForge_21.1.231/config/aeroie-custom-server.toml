@@ -1,0 +1,17 @@
+#Embed custom device assets in Photomancy blueprints and restore them on placement.
+#False requires the destination server to have the matching component installed. Save-local structures are unaffected.
+embedCustomAssetsInBlueprints = true
+#Write per-custom-turret server/client aiming traces to AeroIE/logs/custom_turrets.
+customTurretDiagnostics = false
+#Ticks between diagnostic frames; 1 captures rapid target loss and rotation rollback.
+# Default: 1
+# Range: 1 ~ 200
+customTurretDiagnosticIntervalTicks = 1
+#Maximum bones in a newly placed OBJ custom component.
+# Default: 64
+# Range: > 1
+maxObjBones = 64
+#Maximum bones in a newly placed native GeckoLib custom component.
+# Default: 1024
+# Range: > 1
+maxGeckoLibBones = 1024

@@ -1,0 +1,22 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 16737792,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:lava_swim"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 16766720,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:overflow_saturation_to_absorption"
+		}
+	]
+}

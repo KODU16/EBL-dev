@@ -1,0 +1,81 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Color": -15024384
+			},
+			"weight": 1.0,
+			"key": "tropicraft:bamboo_rainforest"
+		},
+		{
+			"data": {
+				"Color": -15024384
+			},
+			"weight": 1.0,
+			"key": "tropicraft:beach"
+		},
+		{
+			"data": {
+				"Color": -15024384
+			},
+			"weight": 1.0,
+			"key": "tropicraft:kelp_forest"
+		},
+		{
+			"data": {
+				"Color": -15024384
+			},
+			"weight": 1.0,
+			"key": "tropicraft:mangroves"
+		},
+		{
+			"data": {
+				"Color": -15024384
+			},
+			"weight": 1.0,
+			"key": "tropicraft:ocean"
+		},
+		{
+			"data": {
+				"Color": -15024384
+			},
+			"weight": 1.0,
+			"key": "tropicraft:osa_rainforest"
+		},
+		{
+			"data": {
+				"Color": -15024384
+			},
+			"weight": 1.0,
+			"key": "tropicraft:overgrown_mangroves"
+		},
+		{
+			"data": {
+				"Color": -15024384
+			},
+			"weight": 1.0,
+			"key": "tropicraft:rainforest"
+		},
+		{
+			"data": {
+				"Color": -15024384
+			},
+			"weight": 1.0,
+			"key": "tropicraft:river"
+		},
+		{
+			"data": {
+				"Color": -15024384
+			},
+			"weight": 1.0,
+			"key": "tropicraft:tropical_peaks"
+		},
+		{
+			"data": {
+				"Color": -15024384
+			},
+			"weight": 1.0,
+			"key": "tropicraft:tropics"
+		}
+	]
+}

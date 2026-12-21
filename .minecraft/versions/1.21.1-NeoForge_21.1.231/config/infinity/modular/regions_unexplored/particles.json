@@ -1,0 +1,28 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:leaves/magnolia_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:leaves/magnolia_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:leaves/magnolia_white"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:mycotoxic_spore"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:prismarite_sparkle"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:spore/ground"
+		}
+	]
+}

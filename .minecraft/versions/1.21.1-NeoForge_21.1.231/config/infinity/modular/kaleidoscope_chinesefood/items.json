@@ -1,0 +1,264 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:beef_with_scrambled_eggs"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:beef_with_scrambled_eggs_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:big_plate_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:big_plate_chicken_noodles"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:bowl_stack"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:century_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:century_egg_congee"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:chinese_sauerkraut"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:corn_ristra"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:couplet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:dry_pot_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:dry_pot_potatoes"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:dry_pot_spare_ribs"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:eggplant"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:eggplant_seed"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:firecracker"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:four_joy_meatballs"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_light_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_light_gray"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_orange"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_yellow"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:fu_character"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:golden_apple_platter"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:hk_milk_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:horizontal_banner"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:kongming_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:lamb_pilaf"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:lapsang"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:maocai"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:mooncake"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:mooncake_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:mooncake_mold"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:pickle_jar"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:pork_chili_noodles"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:pumpkin_porridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:raw_mooncake"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:raw_steamed_rice_rolls"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:red_rice_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:salt"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:salt_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:salted_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:sauerkraut_beef_noodles"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:seaweed_egg_drop_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:sichuan_boiled_fish"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:sichuan_boiled_pork_slices"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:sichuan_wonton"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:steamed_rice_rolls"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:stir_fried_three_fresh_vegetables"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:stir_fried_three_fresh_vegetables_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:stir_fried_yellow_beef"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:stir_fried_yellow_beef_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:stuffed_eggplant"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:tomato_egg_drop_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:tomato_egg_noodles"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:twice_cooked_pork"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:twice_cooked_pork_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:wonton_noodles"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:yangrou_paomo"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:yangzhou_fried_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:yellow_croaker"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:yellow_croaker_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:yellow_croaker_tofu_soup"
+		}
+	]
+}

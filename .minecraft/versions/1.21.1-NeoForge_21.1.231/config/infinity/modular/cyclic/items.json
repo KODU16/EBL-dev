@@ -1,0 +1,1324 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "cyclic:altar_destruction"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:altar_soliciting"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:amethyst_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:amethyst_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:amethyst_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:amethyst_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:amethyst_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:anvil"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:anvil_magma"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:anvil_void"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_bone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_chocolate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_chorus"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_diamond"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_emerald"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_ender"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_honey"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_iron"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_lapis"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_lofty_stature"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_prismarine"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_sprout"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_sprout_diamond"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:apple_sprout_emerald"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:battery"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:battery_clay"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:battery_infinite"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:beacon"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:beacon_redstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:beacon_sponge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:biomass"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:biomass_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:blockstate_data"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:boomerang_carry"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:boomerang_damage"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:boomerang_stun"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:breaker"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:button_basalt"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:button_blackstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:candle_peace"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:candle_water"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:carbon_paper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:carrot_copper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:carrot_diamond"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:carrot_emerald"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:carrot_ender"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:carrot_lapis"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:carrot_netherite"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:carrot_prismarine"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:carrot_quartz"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:carrot_redstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:carrot_toxic"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:cask"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_antidote"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_antigravity"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_antipotion"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_attack_speed"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_boostpotion"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_creeper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_crit"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_home"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_invisible"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_knockback_resistance"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_longfall"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_luck"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_magicdefense"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_speed"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_starvation"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_stealthpotion"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_stone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_torch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_torch_cave"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_ultimate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_venom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_void"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_water"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_wing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_wither"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_world"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_xp_blocker"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:charm_xp_speed"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:chorus_flight"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:chorus_spectral"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:clock"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:cloud"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:cloud_barrier"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:cloud_ghost"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:cloud_membrane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:collector"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:collector_fluid"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:compressed_cobblestone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:computer_shape"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:conveyor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_bars"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_chain"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_soul_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:copper_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crafter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crafting_bag"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crafting_stick"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crate_mini"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crusher"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crystal_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crystal_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crystal_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crystal_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crystal_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crystal_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crystal_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crystal_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crystal_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:detector_entity"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:detector_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:detector_moon"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:detector_weather"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:dice"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:disenchanter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:doorbell"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:dropper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:emerald_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:emerald_boots"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:emerald_chestplate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:emerald_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:emerald_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:emerald_leggings"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:emerald_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:emerald_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:emerald_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:ender_bag"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:ender_book"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:ender_controller"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:ender_eye_reuse"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:ender_fishing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:ender_pearl_mounted"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:ender_pearl_reuse"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:ender_shelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:ender_torch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:energy_pipe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:entity_data"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:evoker_fang"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:experience_food"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:experience_fountain"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:experience_pylon"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:eye_redstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:eye_teleport"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fan_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:filter_data"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fire_killer"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fireball"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fireplace"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fisher"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:flint_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:flippers"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:flower_absalon_tulip"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:flower_cyan"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:flower_lime_carnation"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:flower_purple_tulip"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fluid_data"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fluid_pipe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:flute_summoning"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:forester"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:gem_amber"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:gem_obsidian"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:generator_fluid"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:generator_food"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:generator_fuel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:generator_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:generator_solar"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:glass_connected"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:glass_dark"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:glass_dark_connected"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:glass_terra"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:glove_climb"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:glowing_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:gold_bars"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:gold_chain"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:gold_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:gold_soul_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:harvester"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:heart"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:heart_empty"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:honey_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:hopper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:hopper_fluid"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:hopper_gold"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:item_infinite"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:item_pipe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:laser"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:laser_cannon"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:lever_remote"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:light_camo"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:location_data"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:lunchbox"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:magma_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:magnet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:mattock"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:mattock_nether"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:mattock_stone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:melter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:membrane"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:milk_bottle"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:miner"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:mob_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:mob_container_empty"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:netherbrick_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:netherbrick_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:netherbrick_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:netherbrick_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:netherbrick_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:netherite_bars"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:netherite_chain"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:netherite_lantern"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:netherite_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:netherite_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:obsidian_pressure_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:packager"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:peat_baked"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:peat_farm"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:peat_fuel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:peat_fuel_enriched"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:peat_unbaked"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:placer"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:placer_fluid"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:plate_launch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:plate_launch_redstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:prospector"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:quiver_damage"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:quiver_lightning"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:rotator"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:sandstone_axe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:sandstone_hoe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:sandstone_pickaxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:sandstone_shovel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:sandstone_sword"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scaffold_fragile"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scaffold_replace"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scaffold_responsive"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_antimatter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_build"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_elevation"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_hypno"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_ice"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_lightning"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_missile"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_offset"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_randomize"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_replace"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_rotation"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_snow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_teleport"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scepter_water"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:screen"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scythe_brush"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scythe_forage"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scythe_harvest"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:scythe_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:settings_data"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:shape_data"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:shearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:shears_flint"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:shears_obsidian"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:shelf"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:shield_bone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:shield_flint"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:shield_leather"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:shield_obsidian"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:shield_wood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:sleeping_mat"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:slime_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:slingshot"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:soil"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:solidifier"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:soulstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:sound_data"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:sound_player"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:sound_recorder"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:soundproofing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:soundproofing_ghost"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spark"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spawn_inspector"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spawner_seeker"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spelunker"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spikes_curse"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spikes_diamond"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spikes_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spikes_iron"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:sponge_lava"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:sponge_milk"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:sprinkler"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:stirrups"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:stirrups_reverse"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:storage_bag"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:structure"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:tank"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:teleport"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:terra_preta"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:tile_transporter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:tile_transporter_empty"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:torch_launcher"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:trash"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:unbreakable_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:unbreakable_reactive"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:uncrafter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:user"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:wax_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:waxed_redstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:wireless_energy"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:wireless_fluid"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:wireless_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:wireless_receiver"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:wireless_transmitter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:workbench"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:wrench"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:xpjuice_bucket"
+		}
+	]
+}

@@ -1,0 +1,28 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:chop"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:cocktail.complete"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:cocktail.shaker"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:cocktail.shaker_close"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:cocktail.shaker_cocktail"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:cocktail.shaker_open"
+		}
+	]
+}

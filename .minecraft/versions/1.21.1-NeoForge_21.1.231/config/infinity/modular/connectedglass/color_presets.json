@@ -1,0 +1,32 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "connectedglass:borderless_glass_$"
+		},
+		{
+			"weight": 1.0,
+			"key": "connectedglass:borderless_glass_$_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "connectedglass:clear_glass_$"
+		},
+		{
+			"weight": 1.0,
+			"key": "connectedglass:clear_glass_$_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "connectedglass:scratched_glass_$"
+		},
+		{
+			"weight": 1.0,
+			"key": "connectedglass:scratched_glass_$_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "connectedglass:tinted_borderless_glass_$"
+		}
+	]
+}

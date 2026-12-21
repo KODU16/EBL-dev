@@ -1,0 +1,196 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:beef_noodles"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:bobo_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:bowl_of_paper_wrapped_fish"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:bowl_of_sweet_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:cabbage_bobo_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:capsicum"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:capsicum_sauce"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:capsicum_seeds"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:cheese_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:cheese_wheel_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:chicken_bobo_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:cooked_donkey_meat"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:deep_frying_pan"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:donkey_burger"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:fish_and_chips"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:fried_cake"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:fried_chicken_chip"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:fried_fish"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:fried_mushroom"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:fried_strange_mushroom"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:gluten"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:gluten_skewer"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:green_tongue"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:paper_wrapped_fish"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:phantom_dumplings"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:phantom_puff"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:potato_bobo_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:potato_chip"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:potato_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:quiche_lorraine"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:quiche_lorraine_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:raw_cabbage_bobo_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:raw_cheese_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:raw_chicken_bobo_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:raw_donkey_meat"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:raw_gluten"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:raw_potato_bobo_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:raw_spring_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:roast_gluten"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:spicy_strips"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:spring_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:spring_roll_medley"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:stargazy_pie"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:stargazy_pie_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:sweet_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:tonkatsu"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:wild_capsicum"
+		},
+		{
+			"weight": 1.0,
+			"key": "casualnessdelight:yorkshire_pudding"
+		}
+	]
+}

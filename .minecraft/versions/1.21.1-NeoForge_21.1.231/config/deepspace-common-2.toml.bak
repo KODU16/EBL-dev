@@ -1,0 +1,30 @@
+#Allowed Values: NONE, BASIC, EXPENSIVE
+decorationDetail = "EXPENSIVE"
+#Allowed Values: NONE, BASIC, EXPENSIVE
+shadingDetail = "EXPENSIVE"
+#Controls procedural planet continent fragmentation: 0 creates broad masses, 1 creates many smaller regions.
+# Default: 0.35
+# Range: 0.0 ~ 1.0
+generatedPlanetTextureFragmentation = 0.35
+#Minimum fraction of other planets selected for each surface night sky.
+# Default: 0.3
+# Range: 0.0 ~ 1.0
+nightSkyPlanetMinFraction = 0.3
+#Maximum fraction of other planets selected for each surface night sky.
+# Default: 1.0
+# Range: 0.0 ~ 1.0
+nightSkyPlanetMaxFraction = 1.0
+#Generate the deterministic undirected Infinite galaxy wormhole graph when Infinite Dimensions is installed.
+infiniteDimensionsWormholes = true
+#Disable Infinite Dimensions book-to-Nether-portal travel while both mods are installed.
+disableInfinityBookPortals = true
+#Infinite galaxy graph density multiplier. 1.0 averages 2.5 wormholes per galaxy; connectivity keeps the minimum average near 2.
+# Default: 1.0
+# Range: 0.0 ~ 2.4
+infiniteWormholeDensity = 1.0
+#Make newly created saves use a four-segment ring world as the primary system. The choice is persisted per save.
+ringWorldOrigin = false
+#Number of broken non-Overworld sections in the primary ring world (0-3). One percent of broken sections are repairable.
+# Default: 0
+# Range: 0 ~ 3
+ringWorldBrokenSectionCount = 2

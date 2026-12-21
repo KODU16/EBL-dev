@@ -1,0 +1,74 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "delicate_dyes:blocks/blurple_jack_o_straw"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "delicate_dyes:blocks/canary_jack_o_straw"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "delicate_dyes:blocks/coral_jack_o_straw"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "delicate_dyes:blocks/lavender_jack_o_straw"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "delicate_dyes:blocks/rose_jack_o_straw"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "delicate_dyes:blocks/sacramento_jack_o_straw"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "delicate_dyes:blocks/sangria_jack_o_straw"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "delicate_dyes:blocks/sky_jack_o_straw"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "delicate_dyes:blocks/umber_jack_o_straw"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "delicate_dyes:blocks/wasabi_jack_o_straw"
+		}
+	]
+}

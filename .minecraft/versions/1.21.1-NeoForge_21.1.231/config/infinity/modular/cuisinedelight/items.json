@@ -1,0 +1,104 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:cuisine_skillet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:fried_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:fried_meat_and_melon"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:fried_mushroom"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:fried_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:fried_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:ham_fried_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:meat_fried_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:meat_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:meat_platter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:meat_with_seafood"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:meat_with_vegetables"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:mixed_fried_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:mixed_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:scrambled_egg_and_tomato"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:seafood_fried_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:seafood_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:seafood_platter"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:seafood_with_vegetables"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:spatula"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:suspicious_mix"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:vegetable_fried_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:vegetable_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "cuisinedelight:vegetable_platter"
+		}
+	]
+}

@@ -1,0 +1,188 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "aeronautics:adjustable_burner"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:andesite_propeller"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:aviators_goggles"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:black_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:black_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:blue_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:blue_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:brown_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:brown_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:cyan_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:cyan_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:end_stone_powder"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:gray_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:gray_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:green_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:green_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:gyroscopic_propeller_bearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:levitite"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:levitite_blend_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:light_blue_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:light_blue_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:light_gray_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:light_gray_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:lime_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:lime_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:magenta_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:magenta_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:mounted_potato_cannon"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:music_disc_cloud_skipper"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:orange_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:orange_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:pearlescent_levitite"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:pink_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:pink_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:propeller_bearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:purple_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:purple_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:red_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:red_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:smart_propeller"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:steam_vent"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:white_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:white_envelope_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:wooden_propeller"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:yellow_envelope"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:yellow_envelope_encased_shaft"
+		}
+	]
+}

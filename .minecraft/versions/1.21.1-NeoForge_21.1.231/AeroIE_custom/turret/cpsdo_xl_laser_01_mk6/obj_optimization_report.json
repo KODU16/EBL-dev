@@ -1,0 +1,124 @@
+[
+  {
+    "part": "base.obj",
+    "source_triangles": 16768,
+    "cleaned_triangles": 16768,
+    "output_triangles": 16638,
+    "removed": {},
+    "source_bytes": 1423328,
+    "output_bytes": 1671006,
+    "bounds_before": [
+      [
+        -5.181209,
+        0.0,
+        -5.197885
+      ],
+      [
+        5.181209,
+        0.634234,
+        5.197885
+      ]
+    ],
+    "bounds_after": [
+      [
+        -5.181209087371826,
+        0.0,
+        -5.197885036468506
+      ],
+      [
+        5.181209087371826,
+        0.6342340111732483,
+        5.197885036468506
+      ]
+    ],
+    "surface_error_blocks": [
+      0.0020678145810961723,
+      0.0011965102748945355
+    ],
+    "source_sha256": "c2560f6bd7e180ab184e16e6f652e663399338e592fd0d9af0fe545084286346",
+    "output_sha256": "201d981d6ee63aaf25327f6914bfb6dea88c69f2646a7d1febf9e7673fda7c37"
+  },
+  {
+    "part": "turret.obj",
+    "source_triangles": 181564,
+    "cleaned_triangles": 168696,
+    "output_triangles": 167923,
+    "removed": {
+      "degenerate": 280,
+      "duplicate": 12588
+    },
+    "source_bytes": 21070662,
+    "output_bytes": 20162437,
+    "bounds_before": [
+      [
+        -4.878727,
+        0.10201,
+        -5.802115
+      ],
+      [
+        4.878727,
+        2.418712,
+        4.671707
+      ]
+    ],
+    "bounds_after": [
+      [
+        -4.878726959228516,
+        0.10200999677181244,
+        -5.802114963531494
+      ],
+      [
+        4.878726959228516,
+        2.4187119007110596,
+        4.6717071533203125
+      ]
+    ],
+    "surface_error_blocks": [
+      0.0018591256812214851,
+      0.0018591256812214851
+    ],
+    "source_sha256": "2d8451896c24b0f083aa98d99391db1633255547aeb4018a2803b279c6bd6302",
+    "output_sha256": "2de53b5e476623d88f678f3d3630cdd6786334651bc119ddc54027103ce366b3"
+  },
+  {
+    "part": "gun.obj",
+    "source_triangles": 27732,
+    "cleaned_triangles": 27722,
+    "output_triangles": 27209,
+    "removed": {
+      "duplicate": 10
+    },
+    "source_bytes": 2783416,
+    "output_bytes": 2751348,
+    "bounds_before": [
+      [
+        -2.173256,
+        0.815099,
+        -1.985619
+      ],
+      [
+        2.173256,
+        2.140279,
+        4.621565
+      ]
+    ],
+    "bounds_after": [
+      [
+        -2.1732559204101562,
+        0.8150990009307861,
+        -1.9856189489364624
+      ],
+      [
+        2.1732559204101562,
+        2.1402790546417236,
+        4.621564865112305
+      ]
+    ],
+    "surface_error_blocks": [
+      5.238909216132015e-05,
+      3.421410292503424e-05
+    ],
+    "source_sha256": "628a2be987210e0d55861e1092aea08bcbce6bf1901ab9c31a9d7b77384404eb",
+    "output_sha256": "2780899796d0c84625f1dcbf8a7e1caca54aaad8a63fd040086ef97482546cc1"
+  }
+]

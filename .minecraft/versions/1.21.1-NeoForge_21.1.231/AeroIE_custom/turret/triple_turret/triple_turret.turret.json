@@ -1,0 +1,513 @@
+{
+  "formatVersion": 1,
+  "deviceType": "turret",
+  "id": "triple_turret",
+  "componentId": "aeroie_legacy:08037ce5-b08a-3e7f-828a-6c65bc17f511",
+  "name": "Custom Turret",
+  "description": "",
+  "placementOriginBone": "",
+  "crafting": {
+    "iconPng": "",
+    "iconName": "",
+    "ingredients": [
+      {
+        "item": "minecraft:iron_ingot",
+        "count": 1
+      }
+    ]
+  },
+  "hudShortName": "TURRET",
+  "geckoModel": "triple_turret/triple_turret.geo.json",
+  "assetSource": "obj",
+  "geckoTexture": "",
+  "turretType": "turret",
+  "fireAnimation": "",
+  "fireAnimationName": "",
+  "fireCooldownTicks": 80,
+  "rotationSpeedDegreesPerTick": 1.0,
+  "weaponType": "projectile",
+  "firepointCount": 3,
+  "flamepointCount": 0,
+  "trailpointCount": 0,
+  "energyPerTick": 1,
+  "laserColor": -10040065,
+  "laserRadius": 0.25,
+  "ammoItemId": "minecraft:arrow",
+  "projectileScale": 1.0,
+  "projectileDamage": 15.0,
+  "projectileExplosionRadius": 0.0,
+  "projectileLifetimeTicks": 300,
+  "projectileSpeedBlocksPerSecond": 120.0,
+  "projectilePenetrationSeconds": 0.0,
+  "projectileFx": {
+    "fx": "custom_triple_amber_wake",
+    "scale": 1.0,
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "projectileModel": {
+    "source": "default",
+    "resourceType": "decoration",
+    "name": "",
+    "assetSource": "obj",
+    "geckoModel": "",
+    "geckoTexture": "",
+    "bones": [],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "firepointIntervalTicks": 20,
+  "thrusterThrust": 20000.0,
+  "thrusterFuelMbPerTickPerPercent": 1,
+  "thrusterFuel": "#aeroie:fuel",
+  "flameSegments": 8,
+  "flameRadius": 0.5,
+  "flameColor": -13391105,
+  "trailRadius": 0.25,
+  "trailColor": -1436103425,
+  "bones": [
+    {
+      "id": "root",
+      "parent": "",
+      "model": "",
+      "texture": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        6.5,
+        0.5,
+        6.5
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "turret",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        6.5,
+        0.0,
+        6.5
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "cannon",
+      "parent": "turret",
+      "model": "",
+      "texture": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        6.5,
+        4.5,
+        11.5
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "long_cannon",
+      "parent": "cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "bone_1",
+      "parent": "root",
+      "model": "triple_turret_base/triple_turret_base.obj",
+      "texture": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        6.5,
+        1.0,
+        6.5
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "bone_2",
+      "parent": "turret",
+      "model": "triple_turret_body/triple_turret_body.obj",
+      "texture": "",
+      "position": [
+        -2.0,
+        2.0,
+        -6.0
+      ],
+      "pivot": [
+        8.5,
+        3.0,
+        12.5
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "bone_3",
+      "parent": "cannon",
+      "model": "triple_turret_cannon/triple_turret_cannon.obj",
+      "texture": "",
+      "position": [
+        2.0,
+        4.0,
+        11.0
+      ],
+      "pivot": [
+        1.5,
+        1.0,
+        8.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "bone_4",
+      "parent": "cannon",
+      "model": "triple_turret_cannon/triple_turret_cannon.obj",
+      "texture": "",
+      "position": [
+        5.0,
+        4.0,
+        11.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "bone_5",
+      "parent": "cannon",
+      "model": "triple_turret_cannon/triple_turret_cannon.obj",
+      "texture": "",
+      "position": [
+        8.0,
+        4.0,
+        11.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "firepoint1",
+      "parent": "long_cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        3.5,
+        4.5,
+        27.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "custom_triple_amber_fire",
+        "scale": 0.875,
+        "rotation": [
+          90.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "firepoint2",
+      "parent": "long_cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        6.5,
+        4.5,
+        27.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "custom_triple_amber_fire",
+        "scale": 0.875,
+        "rotation": [
+          90.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "firepoint3",
+      "parent": "long_cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        9.5,
+        4.5,
+        27.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "custom_triple_amber_fire",
+        "scale": 0.875,
+        "rotation": [
+          90.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ]
+}

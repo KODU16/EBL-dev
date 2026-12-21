@@ -1,0 +1,29 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.triple_turret",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 4,
+        "visible_bounds_height": 4,
+        "visible_bounds_offset": [0, 1, 0]
+      },
+      "bones": [
+        {"name": "root", "pivot": [6.5, 0.5, 6.5]},
+        {"name": "turret", "parent": "root", "pivot": [6.5, 0, 6.5]},
+        {"name": "cannon", "parent": "turret", "pivot": [6.5, 4.5, 11.5]},
+        {"name": "long_cannon", "parent": "cannon", "pivot": [0, 0, 0]},
+        {"name": "bone_1", "parent": "root", "pivot": [6.5, 1, 6.5]},
+        {"name": "bone_2", "parent": "turret", "pivot": [8.5, 3, 12.5]},
+        {"name": "bone_3", "parent": "cannon", "pivot": [1.5, 1, 8]},
+        {"name": "bone_4", "parent": "cannon", "pivot": [0, 0, 0]},
+        {"name": "bone_5", "parent": "cannon", "pivot": [0, 0, 0]},
+        {"name": "firepoint1", "parent": "long_cannon", "pivot": [3.5, 4.5, 27]},
+        {"name": "firepoint2", "parent": "long_cannon", "pivot": [6.5, 4.5, 27]},
+        {"name": "firepoint3", "parent": "long_cannon", "pivot": [9.5, 4.5, 27]}
+      ]
+    }
+  ]
+}

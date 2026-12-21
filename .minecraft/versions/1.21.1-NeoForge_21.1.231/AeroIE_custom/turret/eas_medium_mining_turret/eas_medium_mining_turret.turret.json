@@ -1,0 +1,357 @@
+{
+  "formatVersion": 1,
+  "id": "eas_medium_mining_turret",
+  "componentId": "aeroie_custom:58a22233-06c6-5776-bf1d-f80b879c0270",
+  "deviceType": "turret",
+  "name": "EAS 中型采矿炮塔",
+  "description": "Original EAS NBT block geometry, OBJ assembly at 1:1 scale.",
+  "assetSource": "obj",
+  "geckoModel": "",
+  "geckoTexture": "",
+  "turretType": "heavyturret",
+  "placementOriginBone": "",
+  "crafting": {
+    "iconPng": "",
+    "iconName": "",
+    "ingredients": [
+      {
+        "item": "minecraft:iron_ingot",
+        "count": 1
+      }
+    ]
+  },
+  "hudShortName": "M-MIN",
+  "fireCooldownTicks": 1,
+  "firepointIntervalTicks": 1,
+  "rotationSpeedDegreesPerTick": 3.5,
+  "weaponType": "mining_turret",
+  "firepointCount": 1,
+  "flamepointCount": 0,
+  "trailpointCount": 0,
+  "fireSound": "",
+  "workSound": "",
+  "fireAnimation": "",
+  "fireAnimationName": "",
+  "energyPerTick": 18,
+  "laserColor": -6365697,
+  "laserRadius": 0.24,
+  "ammoItemId": "vsie:electro_magnet_shell",
+  "projectileScale": 1,
+  "projectileDamage": 25,
+  "projectileExplosionRadius": 0,
+  "projectileBallisticsRevision": 1,
+  "projectileLifetimeTicks": 60,
+  "projectileSpeedBlocksPerSecond": 800,
+  "projectilePenetrationSeconds": 0,
+  "projectileFx": {
+    "fx": "",
+    "scale": 1.1,
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "projectileModel": {
+    "source": "default",
+    "resourceType": "decoration",
+    "name": "",
+    "assetSource": "obj",
+    "geckoModel": "",
+    "geckoTexture": "",
+    "bones": [],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bones": [
+    {
+      "id": "root",
+      "parent": "",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        3.5,
+        0.5,
+        5.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "turret",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        3.5,
+        1.5,
+        5.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "cannon",
+      "parent": "turret",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        3.5,
+        3.5,
+        3.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "long_cannon",
+      "parent": "cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base_mesh",
+      "parent": "root",
+      "model": "eas_medium_mining_turret_base/eas_medium_mining_turret_base.obj",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "housing_mesh",
+      "parent": "turret",
+      "model": "eas_medium_mining_turret_housing/eas_medium_mining_turret_housing.obj",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "barrel_mesh",
+      "parent": "long_cannon",
+      "model": "eas_medium_mining_turret_barrel/eas_medium_mining_turret_barrel.obj",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "firepoint1",
+      "parent": "long_cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        3.5,
+        3.5,
+        13.02
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "eas_custom/eas_medium_mining_turret_muzzle",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "fortuneLevel": 5
+}

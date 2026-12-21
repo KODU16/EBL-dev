@@ -1,0 +1,115 @@
+{
+  "formatVersion": 1,
+  "deviceType": "turret",
+  "id": "xir_block_twin_v2",
+  "componentId": "xir:block_twin_v2",
+  "name": "XIR Twin",
+  "hudShortName": "TWIN",
+  "assetSource": "obj",
+  "turretType": "turret",
+  "weaponType": "energy",
+  "ammoItemId": "minecraft:arrow",
+  "firepointCount": 2,
+  "firepointIntervalTicks": 2,
+  "fireCooldownTicks": 26,
+  "rotationSpeedDegreesPerTick": 4,
+  "energyPerTick": 20,
+  "laserColor": -52944,
+  "laserRadius": 0.12,
+  "projectileDamage": 13,
+  "projectileSpeedBlocksPerSecond": 220,
+  "projectileLifetimeTicks": 100,
+  "projectileExplosionRadius": 0.0,
+  "bones": [
+    {
+      "id": "root",
+      "parent": "",
+      "model": "",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "turret",
+      "parent": "root",
+      "model": "",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "cannon",
+      "parent": "turret",
+      "model": "",
+      "pivot": [
+        0,
+        1.26,
+        0
+      ]
+    },
+    {
+      "id": "long_cannon",
+      "parent": "cannon",
+      "model": "",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "fixed_base",
+      "parent": "root",
+      "model": "xir_block_twin_v2/base.obj",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "yaw_armor",
+      "parent": "turret",
+      "model": "xir_block_twin_v2/carriage.obj",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "barrels",
+      "parent": "long_cannon",
+      "model": "xir_block_twin_v2/gun.obj",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "firepoint1",
+      "parent": "long_cannon",
+      "model": "",
+      "pivot": [
+        -0.64,
+        1.26,
+        3.385
+      ]
+    },
+    {
+      "id": "firepoint2",
+      "parent": "long_cannon",
+      "model": "",
+      "pivot": [
+        0.64,
+        1.26,
+        3.385
+      ]
+    }
+  ]
+}

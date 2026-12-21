@@ -1,0 +1,20 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "cbcmoreshells:combat_command_equipment"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmoreshells:magazine_equipment"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmoreshells:rack_stabilizer"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmoreshells:torpedo_tube"
+		}
+	]
+}

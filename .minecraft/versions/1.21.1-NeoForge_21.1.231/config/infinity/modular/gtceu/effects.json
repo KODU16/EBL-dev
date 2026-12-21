@@ -1,0 +1,13 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 7174423,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "gtceu:weak_poison"
+		}
+	]
+}

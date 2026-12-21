@@ -1,0 +1,12 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "netherexp:claret_pickets"
+		},
+		{
+			"weight": 1.0,
+			"key": "netherexp:claret_trellis"
+		}
+	]
+}

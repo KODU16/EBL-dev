@@ -1,0 +1,28 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:h_bomb_dome"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:h_bomb_mini_dome"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:nuke_mushroom_cloud"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:nuke_mushroom_cloud_mk2"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:rocket_flame"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:rocket_trail"
+		}
+	]
+}

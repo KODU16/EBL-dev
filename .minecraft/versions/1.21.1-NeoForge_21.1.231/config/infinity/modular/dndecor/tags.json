@@ -1,0 +1,40 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "dndecor:dyed_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:mineable/pickaxe/andesite_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:mineable/pickaxe/brass_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:mineable/pickaxe/copper_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:mineable/pickaxe/gold_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:mineable/pickaxe/industrial_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:mineable/pickaxe/iron_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:mineable/pickaxe/netherite_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:mineable/pickaxe/zinc_bolt"
+		}
+	]
+}

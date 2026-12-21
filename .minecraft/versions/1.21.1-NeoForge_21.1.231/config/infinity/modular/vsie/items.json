@@ -1,0 +1,232 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "vsie:ammo_box"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:arc_emitter"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:basic_ciws"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:basic_missile"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:basic_missile_launcher"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:basic_screen"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:basic_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:basic_vector_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:cenix_plasma_cannon"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:charged_particles_fuel_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:computronic_substrate"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:control_seat"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:dtfuel_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:e710_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:electro_magnet_rail"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:electro_magnet_rail_accelerator"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:electro_magnet_rail_cannon"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:electro_magnet_rail_core"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:electro_magnet_rail_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:electro_magnet_shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:enemy_autocannon"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:enemy_cannon"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:enemy_core"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:heavy_electromagnet_turret"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:heavy_laser_turret"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:horizontal_mark"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:iff"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:infra_knife_accelerator"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:large_energy_battery"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:large_fueltank"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:large_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:linker"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:medium_energy_battery"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:medium_fueltank"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:medium_laser_turret"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:medium_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:metalic_microlattice"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:particle_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:particle_turret"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:redstone_relay"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:screen_bg"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:shield_generator"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:shield_tool"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:silicon_carbide"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:small_ammobox"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:small_energy_battery"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:small_fueltank"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:small_laser_turret"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:solid_e710"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:target_frame"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:target_frame_ally"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:target_frame_enemy"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:target_frame_enemy_locked"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:test_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:verticle_launching_slot"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:verticle_launching_slot_core"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:warp_data_chip"
+		}
+	]
+}

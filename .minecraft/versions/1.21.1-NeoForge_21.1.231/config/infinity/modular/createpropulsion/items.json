@@ -1,0 +1,176 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:advanced_tilt_adapter"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:assembler_stick"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:auto_glue"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:cable"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:cable_hub"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:cable_relay"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:contraption_remover"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:copycat_wing"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:copycat_wing_12"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:copycat_wing_8"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:coral_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:coral_generator"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:creative_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:creative_vector_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:deepslate_platinum_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:glued_contraption_cloner"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:glued_contraption_mover"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:ion_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:liquid_burner"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:liquid_vector_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:oxidizer_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:pine_resin"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:platinum_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:platinum_casing"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:platinum_fluid_tank"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:platinum_fluid_vessel"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:platinum_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:platinum_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:platinum_ore"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:platinum_sheet"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:raw_platinum"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:raw_platinum_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:redstone_converter"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:redstone_transmission"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:solid_burner"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:solid_fuel_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:stirling_engine"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:tempered_wing"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:tilt_adapter"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:turpentine_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:vector_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:wing"
+		}
+	]
+}

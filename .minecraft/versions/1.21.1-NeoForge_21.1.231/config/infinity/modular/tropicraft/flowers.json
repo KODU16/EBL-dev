@@ -1,0 +1,52 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "tropicraft:acai_vine"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:anemone"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bromeliad"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:canna"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:commelina_diffusa"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:crocosmia"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:croton"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:dracaena"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:magic_mushroom"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:orange_anthurium"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:orchid"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:red_anthurium"
+		}
+	]
+}

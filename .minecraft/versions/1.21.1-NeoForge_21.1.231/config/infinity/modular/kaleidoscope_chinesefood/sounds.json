@@ -1,0 +1,12 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_close"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_open"
+		}
+	]
+}

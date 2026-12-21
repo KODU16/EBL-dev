@@ -1,0 +1,8 @@
+newmtl shell
+Kd 1 1 1
+map_Kd eas_shell_medium.png
+
+newmtl glow
+# aeroie_emissive true
+Kd 1 1 1
+map_Kd eas_shell_medium.png

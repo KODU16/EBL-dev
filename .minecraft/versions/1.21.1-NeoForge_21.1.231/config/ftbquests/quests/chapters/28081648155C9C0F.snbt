@@ -1,0 +1,76 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "28081648155C9C0F"
+	group: ""
+	id: "28081648155C9C0F"
+	images: [ ]
+	order_index: 0
+	quest_links: [{
+		id: "66BF51D10C294CB2"
+		linked_quest: "2B2E40EC9A8281BB"
+		x: 7.5d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			id: "3AA324D65C4DFBC5"
+			tasks: [{
+				id: "0E266AD9CB5F7DCA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AA324D65C4DFBC5"]
+			id: "1AC92F305974E00C"
+			tasks: [{
+				id: "6F77DF2D99E19A63"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1AC92F305974E00C"]
+			id: "09E790E67D7CA9A1"
+			tasks: [{
+				id: "78DA43429B24589F"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["09E790E67D7CA9A1"]
+			id: "4FB3982D4F578CCE"
+			tasks: [{
+				id: "1B483C21CF99AE28"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FB3982D4F578CCE"]
+			id: "2D2BD7FDAEEF6974"
+			tasks: [{
+				id: "410EF189D6522D1B"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4FB3982D4F578CCE"]
+			id: "524AECD915D5A61E"
+			tasks: [{
+				id: "1774CBB9F769B342"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+	]
+}

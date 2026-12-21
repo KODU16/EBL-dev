@@ -1,0 +1,2364 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "dndecor:amethyst_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:amethyst_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:amethyst_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:andesite_boiler"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:andesite_catwalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:andesite_cross_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:andesite_dash_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:andesite_dot_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:andesite_flat_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:andesite_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:andesite_frontlight"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:andesite_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:andesite_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:asurine_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:asurine_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:basalt_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:basalt_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:basalt_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:beam"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:belt_connector"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:black_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blackstone_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blackstone_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blackstone_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:blue_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brass_boiler"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brass_catwalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brass_cross_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brass_dash_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brass_dot_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brass_flat_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brass_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brass_frontlight"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brass_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brass_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:breaker_switch"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:brown_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:calcite_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:calcite_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:copper_boiler"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:copper_catwalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:copper_cross_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:copper_dash_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:copper_dot_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:copper_flat_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:copper_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:copper_frontlight"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:copper_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:copper_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:crimsite_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:crimsite_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_amethyst"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_amethyst_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_amethyst_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_amethyst_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_amethyst_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_amethyst_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_amethyst_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_amethyst_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_basalt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_basalt_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_basalt_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_basalt_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_basalt_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_basalt_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_basalt_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_basalt_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_blackstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_blackstone_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_blackstone_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_blackstone_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_blackstone_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_blackstone_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_blackstone_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_blackstone_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_dolomite"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_dolomite_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_dolomite_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_dolomite_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_dolomite_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_dolomite_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_dolomite_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_dolomite_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_gabbro"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_gabbro_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_gabbro_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_gabbro_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_gabbro_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_gabbro_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_gabbro_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_gabbro_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_netherrack"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_netherrack_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_netherrack_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_netherrack_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_netherrack_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_netherrack_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_netherrack_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_netherrack_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_packed_mud"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_packed_mud_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_packed_mud_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_packed_mud_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_packed_mud_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_packed_mud_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_packed_mud_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_packed_mud_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_stone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_stone_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_stone_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_stone_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_stone_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_stone_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_stone_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_stone_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_weathered_limestone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_weathered_limestone_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_weathered_limestone_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_weathered_limestone_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_weathered_limestone_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_weathered_limestone_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_weathered_limestone_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cut_weathered_limestone_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:cyan_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dark_metal_block_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dark_metal_block_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dark_metal_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dark_metal_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dark_metal_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dark_metal_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:deepslate_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:deepslate_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:diagonal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:diagonal_metal_support"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:diorite_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:diorite_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dolomite"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dolomite_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dolomite_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dolomite_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dripstone_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:dripstone_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:exposed_copper_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gabbro"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gabbro_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gabbro_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gabbro_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gold_boiler"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gold_catwalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gold_cross_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gold_dash_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gold_dot_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gold_flat_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gold_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gold_frontlight"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gold_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gold_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:granite_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:granite_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:gray_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:green_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:industrial_boiler"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:industrial_catwalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:industrial_cross_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:industrial_dash_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:industrial_dot_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:industrial_flat_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:industrial_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:industrial_frontlight"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:industrial_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:industrial_plating_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:industrial_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:iron_boiler"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:iron_catwalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:iron_cross_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:iron_dash_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:iron_dot_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:iron_flat_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:iron_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:iron_frontlight"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:iron_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:iron_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:large_andesite_chain"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:large_brass_chain"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:large_copper_chain"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:large_dark_metal_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:large_gold_chain"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:large_industrial_chain"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:large_iron_chain"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:large_netherite_chain"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:large_zinc_chain"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:layered_amethyst"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:layered_basalt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:layered_blackstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:layered_dolomite"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:layered_gabbro"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:layered_netherrack"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:layered_packed_mud"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:layered_stone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:layered_weathered_limestone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_blue_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:light_gray_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:lime_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:limestone_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:limestone_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:magenta_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:metal_support"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherite_boiler"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherite_catwalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherite_cross_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherite_dash_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherite_dot_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherite_flat_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherite_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherite_frontlight"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherite_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherite_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherrack_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherrack_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:netherrack_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:ochrum_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:ochrum_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:orange_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:ornate_grate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:ornate_iron_glass"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:ornate_iron_glass_pane"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:oxidized_copper_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:packed_mud_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:packed_mud_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:packed_mud_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:pink_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_amethyst"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_amethyst_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_amethyst_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_amethyst_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_basalt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_basalt_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_basalt_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_basalt_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_blackstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_blackstone_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_blackstone_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_blackstone_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_dolomite"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_dolomite_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_dolomite_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_dolomite_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_gabbro"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_gabbro_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_gabbro_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_gabbro_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_netherrack"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_netherrack_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_netherrack_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_netherrack_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_packed_mud"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_packed_mud_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_packed_mud_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_packed_mud_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_stone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_stone_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_stone_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_stone_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_weathered_limestone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_weathered_limestone_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_weathered_limestone_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:polished_cut_weathered_limestone_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:purple_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:red_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:scorchia_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:scorchia_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:scoria_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:scoria_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_amethyst_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_amethyst_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_amethyst_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_amethyst_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_basalt_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_basalt_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_basalt_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_basalt_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_blackstone_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_blackstone_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_blackstone_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_blackstone_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_dolomite_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_dolomite_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_dolomite_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_dolomite_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_gabbro_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_gabbro_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_gabbro_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_gabbro_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_netherrack_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_netherrack_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_netherrack_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_netherrack_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_packed_mud_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_packed_mud_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_packed_mud_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_packed_mud_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_stone_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_stone_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_stone_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_stone_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_weathered_limestone_brick_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_weathered_limestone_brick_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_weathered_limestone_brick_wall"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:small_weathered_limestone_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_black_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_blue_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_brown_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_cyan_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_gray_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_green_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_light_blue_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_light_gray_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_lime_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_magenta_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_orange_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_pink_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_purple_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_red_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_white_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:solid_yellow_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:stepped_lever"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:stone_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:stone_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:stone_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:text_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:tuff_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:tuff_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:veridium_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:veridium_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:waxed_copper_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:waxed_exposed_copper_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:waxed_oxidized_copper_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:waxed_weathered_copper_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:weathered_copper_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:weathered_limestone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:weathered_limestone_crushing_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:weathered_limestone_millstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:weathered_limestone_pillar"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:white_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_container"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_display_board"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_flywheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_large_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_large_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_large_industrial_cogwheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:yellow_velvet_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:zinc_boiler"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:zinc_bricks"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:zinc_catwalk"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:zinc_checker_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:zinc_cross_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:zinc_dash_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:zinc_dot_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:zinc_flat_bolt"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:zinc_floor"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:zinc_frontlight"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:zinc_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:zinc_sheet_metal"
+		}
+	]
+}

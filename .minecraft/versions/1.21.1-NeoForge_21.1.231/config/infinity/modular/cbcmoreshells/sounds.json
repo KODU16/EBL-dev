@@ -1,0 +1,28 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "cbcmoreshells:dual_cannon_1"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmoreshells:dual_cannon_2"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmoreshells:dual_cannon_3"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmoreshells:rocket_launch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmoreshells:servicebell"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmoreshells:sonar_pulse"
+		}
+	]
+}

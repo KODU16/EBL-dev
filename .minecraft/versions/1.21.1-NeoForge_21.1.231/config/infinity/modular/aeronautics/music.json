@@ -1,0 +1,32 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "aeronautics:music.adrift"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:music.cirrus"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:music.clear"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:music.glide"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:music.mammatus"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:music.rain"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:music_disc.cloud_skipper"
+		}
+	]
+}

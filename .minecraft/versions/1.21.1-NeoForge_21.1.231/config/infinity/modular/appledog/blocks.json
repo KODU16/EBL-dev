@@ -1,0 +1,14 @@
+{
+	"elements": [
+		{
+			"data": {
+				"top": true,
+				"laggy": false,
+				"float": true,
+				"full": true
+			},
+			"weight": 1.0,
+			"key": "appledog:appledog_block"
+		}
+	]
+}

@@ -1,0 +1,4 @@
+#Enable enemy AI obstacle scanning and steering. False preserves navigation, attacks and physical collisions.
+avoidanceEnabled = true
+#Enable native CBC flight smoke for enemy cannon shells. Impact particles are independent.
+enemyCannonFlightSmoke = false

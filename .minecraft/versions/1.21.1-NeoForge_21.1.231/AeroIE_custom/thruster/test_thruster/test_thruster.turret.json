@@ -1,0 +1,223 @@
+{
+  "formatVersion": 1,
+  "deviceType": "thruster",
+  "id": "test_thruster",
+  "name": "Custom Thruster",
+  "description": "",
+  "placementOriginBone": "",
+  "crafting": {
+    "iconPng": "",
+    "iconName": "",
+    "ingredients": [
+      {
+        "item": "minecraft:iron_ingot",
+        "count": 1
+      }
+    ]
+  },
+  "hudShortName": "",
+  "geckoModel": "test_thruster/test_thruster.geo.json",
+  "assetSource": "obj",
+  "geckoTexture": "",
+  "turretType": "turret",
+  "fireAnimation": "",
+  "fireAnimationName": "",
+  "fireCooldownTicks": 20,
+  "rotationSpeedDegreesPerTick": 5.625,
+  "weaponType": "energy",
+  "firepointCount": 0,
+  "flamepointCount": 1,
+  "trailpointCount": 1,
+  "energyPerTick": 1,
+  "laserColor": -10040065,
+  "laserRadius": 0.25,
+  "ammoItemId": "minecraft:arrow",
+  "projectileScale": 1.0,
+  "projectileDamage": 15.0,
+  "projectileExplosionRadius": 0.0,
+  "projectileLifetimeTicks": 300,
+  "projectileSpeedBlocksPerSecond": 120.0,
+  "projectileFx": {
+    "fx": "",
+    "scale": 1.0,
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "projectileModel": {
+    "source": "default",
+    "resourceType": "decoration",
+    "name": "",
+    "assetSource": "obj",
+    "geckoModel": "",
+    "geckoTexture": "",
+    "bones": [],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "firepointIntervalTicks": 1,
+  "thrusterThrust": 2000000.0,
+  "thrusterFuelMbPerTickPerPercent": 100,
+  "thrusterFuel": "#aeroie:fuel",
+  "flameSegments": 8,
+  "flameRadius": 2.5,
+  "flameColor": -13391105,
+  "trailRadius": 3.5,
+  "trailColor": -1436103425,
+  "bones": [
+    {
+      "id": "root",
+      "parent": "",
+      "model": "",
+      "texture": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        -4.5,
+        4.5,
+        -8.5
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "flamepoint1",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        -4.5,
+        4.5,
+        -5.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "trailpoint1",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        -4.5,
+        4.5,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "bone_1",
+      "parent": "root",
+      "model": "big_thruster/big_thruster.obj",
+      "texture": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        180.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1.0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ]
+}

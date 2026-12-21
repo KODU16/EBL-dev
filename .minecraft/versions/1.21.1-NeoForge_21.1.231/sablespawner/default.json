@@ -1,0 +1,12 @@
+{
+  "levels": [
+    0,
+    100,
+    200,
+    500,
+    1000
+  ],
+  "enemy_prefix": "[XIR]",
+  "ally_prefix": "[EAS]",
+  "neutral_prefix": "[NEUTRAL] "
+}

@@ -1,0 +1,389 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Color": -8934609
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:allium_shrubland"
+		},
+		{
+			"data": {
+				"Color": -8934609
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:amaranth_grassland"
+		},
+		{
+			"data": {
+				"Color": 10860373
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:araucaria_savanna"
+		},
+		{
+			"data": {
+				"Color": 14194987
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:aspen_boreal"
+		},
+		{
+			"data": {
+				"Color": -5331926
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:atacama_outback"
+		},
+		{
+			"data": {
+				"Color": 10860373
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:baobab_savanna"
+		},
+		{
+			"data": {
+				"Color": -11554018
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:basalt_barrera"
+		},
+		{
+			"data": {
+				"Color": 6337104
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:bayou"
+		},
+		{
+			"data": {
+				"Color": 2263842
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:black_forest"
+		},
+		{
+			"data": {
+				"Color": -9591962
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:canadian_shield"
+		},
+		{
+			"data": {
+				"Color": 13414235
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:cika_woods"
+		},
+		{
+			"data": {
+				"Color": 5999709
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:coconino_meadow"
+		},
+		{
+			"data": {
+				"Color": 2263842
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:coniferous_forest"
+		},
+		{
+			"data": {
+				"Color": 10145074
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:crag_gardens"
+		},
+		{
+			"data": {
+				"Color": 13388072
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:crimson_tundra"
+		},
+		{
+			"data": {
+				"Color": 6337104
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:cypress_swamplands"
+		},
+		{
+			"data": {
+				"Color": 6975545
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:cypress_wetlands"
+		},
+		{
+			"data": {
+				"Color": 2263842
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:dacite_ridges"
+		},
+		{
+			"data": {
+				"Color": 2263842
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:dacite_shore"
+		},
+		{
+			"data": {
+				"Color": -5331926
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:dead_sea"
+		},
+		{
+			"data": {
+				"Color": 6589494
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:ebony_woods"
+		},
+		{
+			"data": {
+				"Color": 11898572
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:enchanted_tangle"
+		},
+		{
+			"data": {
+				"Color": -10444421
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:eroded_borealis"
+		},
+		{
+			"data": {
+				"Color": 7048739
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:firecracker_chaparral"
+		},
+		{
+			"data": {
+				"Color": 6530362
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:forgotten_forest"
+		},
+		{
+			"data": {
+				"Color": 10145074
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:fragment_jungle"
+		},
+		{
+			"data": {
+				"Color": 2263842
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:frosted_coniferous_forest"
+		},
+		{
+			"data": {
+				"Color": -10444421
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:frosted_taiga"
+		},
+		{
+			"data": {
+				"Color": 15834405
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:howling_peaks"
+		},
+		{
+			"data": {
+				"Color": 10855786
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:ironwood_gour"
+		},
+		{
+			"data": {
+				"Color": 14180771
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:jacaranda_jungle"
+		},
+		{
+			"data": {
+				"Color": 10275901
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:lush_stacks"
+		},
+		{
+			"data": {
+				"Color": 14206262
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:maple_taiga"
+		},
+		{
+			"data": {
+				"Color": -5331926
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:mojave_desert"
+		},
+		{
+			"data": {
+				"Color": 10210365
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:orchard"
+		},
+		{
+			"data": {
+				"Color": 7110705
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:overgrowth_woodlands"
+		},
+		{
+			"data": {
+				"Color": 11056293
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:pale_bog"
+		},
+		{
+			"data": {
+				"Color": 10003745
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:prairie"
+		},
+		{
+			"data": {
+				"Color": 11957015
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:pumpkin_valley"
+		},
+		{
+			"data": {
+				"Color": -11554018
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:rainbow_beach"
+		},
+		{
+			"data": {
+				"Color": 10855786
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:red_rock_peaks"
+		},
+		{
+			"data": {
+				"Color": 10855786
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:red_rock_valley"
+		},
+		{
+			"data": {
+				"Color": 8896351
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:redwood_thicket"
+		},
+		{
+			"data": {
+				"Color": 8231780
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:rose_fields"
+		},
+		{
+			"data": {
+				"Color": 10855786
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:rugged_badlands"
+		},
+		{
+			"data": {
+				"Color": 10999916
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:sakura_grove"
+		},
+		{
+			"data": {
+				"Color": 15834405
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:shattered_glacier"
+		},
+		{
+			"data": {
+				"Color": 10855786
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:sierra_badlands"
+		},
+		{
+			"data": {
+				"Color": 7135854
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:skyris_vale"
+		},
+		{
+			"data": {
+				"Color": 11190111
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:temperate_grove"
+		},
+		{
+			"data": {
+				"Color": 10145074
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:tropical_rainforest"
+		},
+		{
+			"data": {
+				"Color": 12435265
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:weeping_witch_forest"
+		},
+		{
+			"data": {
+				"Color": 5737549
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:white_mangrove_marshes"
+		},
+		{
+			"data": {
+				"Color": -5331926
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:windswept_desert"
+		},
+		{
+			"data": {
+				"Color": 5416309
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:zelkova_forest"
+		}
+	]
+}

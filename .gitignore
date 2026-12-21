@@ -1,0 +1,31 @@
+# Whitelist: only files needed for syncing client/server development fixes.
+/*
+!.gitignore
+!.minecraft/
+.minecraft/*
+!.minecraft/versions/
+.minecraft/versions/*
+!.minecraft/versions/1.21.1-NeoForge_21.1.231/
+.minecraft/versions/1.21.1-NeoForge_21.1.231/*
+!.minecraft/versions/1.21.1-NeoForge_21.1.231/mods/
+!.minecraft/versions/1.21.1-NeoForge_21.1.231/config/
+!.minecraft/versions/1.21.1-NeoForge_21.1.231/kubejs/
+!.minecraft/versions/1.21.1-NeoForge_21.1.231/defaultconfigs/
+!.minecraft/versions/1.21.1-NeoForge_21.1.231/global_packs/
+!.minecraft/versions/1.21.1-NeoForge_21.1.231/datapacks/
+!.minecraft/versions/1.21.1-NeoForge_21.1.231/sablespawner/
+!.minecraft/versions/1.21.1-NeoForge_21.1.231/AeroIE_custom/
+!/.automatic-seat-patch.js
+!/.eas-spawner-patch.js
+!/.planet-seat-patch.js
+!/ModpackAssistant.py
+
+# Runtime caches and large cosmetic/client-only content inside included trees.
+.minecraft/versions/1.21.1-NeoForge_21.1.231/mods/.connector/
+.minecraft/versions/1.21.1-NeoForge_21.1.231/mods/libs/
+.minecraft/versions/1.21.1-NeoForge_21.1.231/mods/ysm-*.jar
+.minecraft/versions/1.21.1-NeoForge_21.1.231/config/yes_steve_model/
+
+# Yes Steve Model generated caches at any depth.
+**/yes_steve_model/
+**/yes_steve_model*/

@@ -1,0 +1,11 @@
+{
+	"elements": [
+		{
+			"data": {
+				"fluidName": "aeroengineering:aviation_kerosene"
+			},
+			"weight": 1.0,
+			"key": "aeroengineering:aviation_kerosene"
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"elements": [
+		{
+			"data": {
+				"fluidName": "vsie:charged_particles_fuel"
+			},
+			"weight": 1.0,
+			"key": "vsie:charged_particles_fuel"
+		},
+		{
+			"data": {
+				"fluidName": "vsie:dtfuel"
+			},
+			"weight": 1.0,
+			"key": "vsie:dtfuel"
+		},
+		{
+			"data": {
+				"fluidName": "vsie:e710"
+			},
+			"weight": 1.0,
+			"key": "vsie:e710"
+		}
+	]
+}

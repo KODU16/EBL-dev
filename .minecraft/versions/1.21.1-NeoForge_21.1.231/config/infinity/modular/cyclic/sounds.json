@@ -1,0 +1,212 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "cyclic:basey"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:bass_echo"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:bip"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:block_scaffolding_0"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:block_scaffolding_1"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:buzzp"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:bwewe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:bwoaaap"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:chaos_reaper"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:coin"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crack"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:crackle"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:dcoin"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:dice_mike_koenig"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:dice_mike_koenig_short"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:doorbell_mikekoenig"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:dungeonfinder"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:equip_emerald"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:explosm"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fan_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fan_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fan_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fill"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fireball_explode"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:fireball_staff_launch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:firelaunch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:frost_staff_launch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:goodlaunch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:guitar"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:hovering"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:laserbeanpew"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:lightning_staff_launch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:machine_launch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:magic_missile"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:metal_pitch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:monster_ball_capture"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:monster_ball_release"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:pew"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:pew_long"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:pow"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:powerupscales"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:pschew_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spikemaybe"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spikes_in"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spikes_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spikes_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:spirit_seeker"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:step_height_down"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:step_height_up"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:thunk"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:tool_mode"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:warp_echo"
+		}
+	]
+}

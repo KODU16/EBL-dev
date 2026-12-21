@@ -1,0 +1,188 @@
+{
+  "formatVersion": 1,
+  "deviceType": "weapon",
+  "id": "electromagnetic_weapon",
+  "name": "Custom Weapon",
+  "description": "",
+  "placementOriginBone": "",
+  "crafting": {
+    "iconPng": "",
+    "iconName": "",
+    "ingredients": [
+      {
+        "item": "minecraft:iron_ingot",
+        "count": 1
+      }
+    ]
+  },
+  "hudShortName": "EML",
+  "geckoModel": "electromagnetic_weapon/electromagnetic_weapon.geo.json",
+  "assetSource": "obj",
+  "geckoTexture": "",
+  "turretType": "turret",
+  "fireAnimation": "",
+  "fireAnimationName": "",
+  "fireCooldownTicks": 20,
+  "rotationSpeedDegreesPerTick": 5.625,
+  "weaponType": "projectile",
+  "firepointCount": 1,
+  "flamepointCount": 0,
+  "trailpointCount": 0,
+  "energyPerTick": 1,
+  "laserColor": -10040065,
+  "laserRadius": 0.25,
+  "ammoItemId": "minecraft:arrow",
+  "projectileScale": 1,
+  "projectileDamage": 15,
+  "projectileExplosionRadius": 2,
+  "projectileLifetimeTicks": 30,
+  "projectileSpeedBlocksPerSecond": 1000,
+  "projectilePenetrationSeconds": 0.02,
+  "projectileFx": {
+    "fx": "custom_weapon_violet_wake",
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "projectileModel": {
+    "source": "default",
+    "resourceType": "decoration",
+    "name": "",
+    "assetSource": "obj",
+    "geckoModel": "",
+    "geckoTexture": "",
+    "bones": [],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "firepointIntervalTicks": 1,
+  "thrusterThrust": 20000,
+  "thrusterFuelMbPerTickPerPercent": 1,
+  "thrusterFuel": "#aeroie:fuel",
+  "flameSegments": 8,
+  "flameRadius": 0.5,
+  "flameColor": -13391105,
+  "trailRadius": 0.25,
+  "trailColor": -1436103425,
+  "bones": [
+    {
+      "id": "root",
+      "parent": "",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        1.5,
+        0.75,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "firepoint1",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        1.5,
+        0.5,
+        2.8849
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "custom_weapon_violet_fire",
+        "scale": 0.28125,
+        "rotation": [
+          90,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "bone_1",
+      "parent": "root",
+      "model": "electromagnetic_weapon/electromagnetic_weapon.obj",
+      "texture": "",
+      "position": [
+        0,
+        -0.1895,
+        0
+      ],
+      "pivot": [
+        1.5,
+        0.8793,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "nativePivotOverride": false,
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

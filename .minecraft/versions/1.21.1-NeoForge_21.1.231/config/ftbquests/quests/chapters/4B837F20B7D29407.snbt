@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4B837F20B7D29407"
+	group: "6470847FF4BB7292"
+	id: "4B837F20B7D29407"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0DEFAB090EB17936"
+			tasks: [{
+				id: "0BC32D152CDAC20F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0DEFAB090EB17936"]
+			id: "7EFB0E6AF9AEE2A0"
+			tasks: [{
+				id: "72AF09435479C123"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(createbigcannons:autocannon_cartridges)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+	]
+}

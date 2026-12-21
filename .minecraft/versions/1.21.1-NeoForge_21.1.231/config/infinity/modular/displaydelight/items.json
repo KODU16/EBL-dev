@@ -1,0 +1,1532 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_cherry_cream_soda"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_duck_noodles"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_dune_platter"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_passion_aloe_nectar"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_passion_fruit_glazed_duck"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_perch_with_mushrooms"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_pickerelweed_juice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_pike_with_beetroot"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_plated_cherry_cookie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_plated_escargot"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_plated_maple_cookie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_plated_mulberry_cookie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_seared_venison"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_slabdish"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_small_plated_adzuki_cake_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_small_plated_banana_cake_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_small_plated_chocolate_cake_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_small_plated_mint_cake_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_small_plated_strawberry_cake_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_small_plated_vanilla_cake_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_small_plated_yucca_gateau_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:abd_venison_with_bamboo_shoots"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_baked_pollock_with_carrots"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_bass_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_buckling"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_crispy_nori_kelp"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_fish_and_chips"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_fish_chorba"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_halaszle"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_halibut_with_tartar_sauce"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_jellyfish_jelly"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_large_fish_with_vegetables"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_plated_catfish_barbecue"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_poor_fisher_chowder"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_rollmops"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_small_plated_fried_perch_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_small_plated_raw_fish_fillet_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_tuna_spaghetti"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_turtle_meat_dish"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:acd_unusual_fish_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ad_acacia_blossom_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ad_kangaroo_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ad_kangaroo_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ad_lobster_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ad_maggot_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ad_plated_bison_burger"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ad_plated_bunfungus_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ad_plated_gongylidia_bruschetta"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:apple_cider"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:bacon_and_eggs"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:baked_cod_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:beef_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:beetroot_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:bnc_cheesy_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:bnc_creamy_onion_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:bnc_fiery_fondue"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:bnc_horror_lasagna"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:bnc_plated_ham_and_cheese_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:bnc_scarlet_pierogi"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:bnc_small_plated_quiche_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:bnc_vegetable_omelet"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:bone_broth"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:cd_corn_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:cd_cornbread_stuffing"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:cd_creamed_corn"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:cd_creamy_corn_drink"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:cd_nachos_bowl"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:cd_plated_classic_corn_dog"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:cd_plated_grilled_corn"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:cd_plated_taco"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:chicken_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:cooked_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_bisque"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_clam_bake"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_clam_chowder"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_coconut_milk"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_coconut_pudding"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_coral_crunch"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_kelp_shake"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_plated_fish_stick"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_plated_frog_leg_kebab"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_plated_shrimp_skewer"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_plated_squid_kebab"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_plated_stuffed_nautilus_shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_seafood_gumbo"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_shrimp_fried_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:crd_surf_and_turf"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_creamed_corn"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_eggplant_parmesan"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_fried_eggplant_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_hearty_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_avocado_toast"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_beef_burrito"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_calamari_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_chicken_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_chicken_roll_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_chicken_taco"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_egg_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_eggplant_burger"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_elote"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_empanada"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_fish_taco"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_midori_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_midori_roll_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_mutton_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_pork_wrap"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_pufferfish_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_rice_ball"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_plated_tropical_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_poached_eggplants"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_small_plated_calamari_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_small_plated_chicken_roll_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_small_plated_cut_pickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_small_plated_egg_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_small_plated_midori_roll_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_small_plated_pufferfish_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_small_plated_tropical_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ctd_spicy_curry"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_berry_matcha_latte"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_cactus_chili"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_cactus_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_ender_nectar"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_field_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_matcha_ice_cream"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_matcha_latte"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_matcha_milkshake"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_plated_cantaloupe_bread"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_plated_cantaloupe_popsicle"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_plated_cheeseburger"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_plated_cooked_marshmallow_stick"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_plated_deluxe_cheeseburger"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_plated_nut_butter_and_jelly_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_plated_smore"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_plated_wrapped_cantaloupe"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_salmonberry_ice_cream"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_salmonberry_milkshake"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_sinigang"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_small_plated_pumpkin_pie_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_small_plated_salmonberry_pie_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:df_stuffed_cantaloupe"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_apple_juice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_asparagus_and_bacon_cheesy"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_asparagus_frittata"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_asparagus_mushroom_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_asparagus_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_asparagus_soup_creamy"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_chili_pepper_salmon"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_cinnamon_apples"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_cinnamon_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_cranberry_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_cranberry_juice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_glow_berry_juice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_goat_cheese_beetroot_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_mac_and_cheese"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_peanut_honey_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_peanut_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_peperonata"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_berry_sweet_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_cheese_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_chocolate_cookie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_cranberry_goat_cheese_toast"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_cranberry_jelly_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_glow_berry_jelly_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_glow_berry_sweet_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_grilled_cheese"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_peanut_butter_honey_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_peanut_butter_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_snickerdoodle"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_sugar_cookie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_sweet_berry_jelly_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_plated_sweet_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_small_plated_berry_sweet_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_small_plated_cheese_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_small_plated_cranberry_cobbler_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_small_plated_glow_berry_sweet_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_small_plated_honeyed_goat_cheese_tart_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_small_plated_sweet_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_sweet_berry_juice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_sweet_potato_casserole"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ed_sweet_potato_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_assorted_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_bubble_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_chorus_flower_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_chorus_fruit_milk_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_chorus_fruit_wine"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_dragon_breath_and_chorus_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_dragon_breath_soda"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_dragon_leg_with_sauce"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_dragon_meat_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_end_mixed_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_ender_congee"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_ender_noodle"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_enderman_gristle_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_grilled_shulker"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_plated_chorus_flower_pie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_plated_chorus_fruit_popsicle"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_plated_end_barbecue_stick"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_plated_ender_bamboo_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_plated_stuffed_rice_cake"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_roasted_dragon_steak"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_shulker_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_small_plated_chorus_fruit_pie_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_steamed_dragon_egg"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:edd_stir_fried_shulker_meat"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_amberveil_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_amberveiled_curry"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_chicken_curry"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_chorus_juice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_chorus_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_ender_paella"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_endermite_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_pearl_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_plated_crawling_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_plated_crispy_skewer"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_plated_strange_eclair"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_plated_uncanny_cookies"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_small_plated_chorus_pie_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_steak_fries"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_stuffed_shulker_bowl"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_twisted_cereal"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:erd_veil_of_flames_risotto"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fd_christmas_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fd_festive_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fd_salmon_verrines"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fish_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:food_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_black_cod"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_black_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_blazing_chili"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_coffee"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_dandelion_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_gamblers_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_green_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_plated_green_tea_cookie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_purulent_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_rose_hip_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_small_plated_coffee_cake_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_small_plated_rose_hip_pie_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_tea_curry"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fr_yellow_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fried_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:fruit_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:gleaming_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:glow_berry_custard"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:grilled_salmon"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:honey_glazed_ham"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:hot_cocoa"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_chicken_curry"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_cod_deluxe"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_hearty_lunch"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_mushroom_pot_pie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_omurice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_pasta_with_mushroom_sauce"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_potato_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_pufferfish_broth"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_red_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_rice_pudding"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_roasted_mutton_rack"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_sweet_berry_custard"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:lm_tomato_egg_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:md_bowl_of_stuffed_squid"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:md_cave_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:md_glow_ink_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:md_pasta_with_veggieballs"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:md_plate_of_fake_meatloaf"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:md_plate_of_glazed_arachnid_limbs"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:md_plated_cave_hamburger"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:md_plated_squid_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:md_plated_vegan_hamburger"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:md_plated_vegan_wrap"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:md_takoyaki"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:md_vegan_steak_and_potatoes"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:melon_juice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mixed_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_bleeding_tartar"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_blue_tenderloin_steak"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_breakfast_sampler"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_crimson_stroganoff"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_dried_ghast_with_milk"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_egg_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_fried_hoglin_chop"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_ghast_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_giant_takoyaki"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_hot_wings"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plate_of_cold_striderloaf"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plate_of_ghasta_with_cream"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plate_of_striderloaf"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plate_of_stuffed_hoglin"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plate_of_stuffed_hoglin_ham"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plate_of_stuffed_hoglin_snout"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plated_bacon-wrapped_sausage_on_a_stick"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plated_chilidog"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plated_fries_ghasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plated_hotdog_with_mixed_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plated_hotdog_with_nether_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plated_nether_burger"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plated_red_loin_on_a_stick"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plated_spicy_cotton"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plated_spicy_skewer"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_plated_stuffed_pepper"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_rock_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_sausage_and_potatoes"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_scotch_eggs"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_sizzling_pudding"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_small_plated_magma_cake_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_spicy_curry"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_spicy_hoglin_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_spicy_noodle_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_strider_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_strider_with_grilled_fungus"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mnd_twisted_ghasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mushroom_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:mushroom_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:nd_grilled_strider"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:nd_plate_of_stuffed_hoglin_ham"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:nd_plate_of_stuffed_hoglin_roast"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:nd_plate_of_stuffed_hoglin_snout"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:nd_plated_nether_skewer"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:nd_strider_moss_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:nd_warped_moldy_meat"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:nether_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:noodle_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:od_bowl_of_guardian_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:od_braised_sea_pickle"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:od_plated_baked_tentacle_on_a_stick"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:od_plated_cooked_stuffed_cod"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:od_plated_elder_guardian_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:od_plated_fugu_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:od_plated_honey_fried_kelp"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:od_seagrass_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:od_small_plated_elder_guardian_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:od_small_plated_fugu_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:od_squid_rings"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:onion_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:pasta_with_meatballs"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:pasta_with_mutton_chop"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:pd_pineapple_fried_rice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:pd_pineapple_ice_cream"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:pd_pineapple_juice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:pd_pineapple_milk_shake"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:pd_small_plated_pineapple_cake_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:pd_small_plated_pineapple_pie_side"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_bacon_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_barbecue_stick"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_cabbage_rolls"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_chicken_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_cod_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_cookie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_dumplings"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_egg_sandwich"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_hamburger"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_honey_cookie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_kelp_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_kelp_roll_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_melon_popsicle"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_mutton_wrap"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_pumpkin_pie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_salmon_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_stuffed_potato"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:plated_sweet_berry_cookie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:pumpkin_soup"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:rabbit_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:ratatouille"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:roast_chicken"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:roasted_mutton_chops"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:shepherds_pie"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:small_food_plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:small_plated_apple_pie_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:small_plated_cabbage_rolls"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:small_plated_cake_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:small_plated_chocolate_pie_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:small_plated_cod_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:small_plated_kelp_roll_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:small_plated_pumpkin_pie_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:small_plated_salmon_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:small_plated_stuffed_potato"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:small_plated_sweet_berry_cheesecake_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:squid_ink_pasta"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:steak_and_potatoes"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:stuffed_pumpkin"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:vegetable_noodles"
+		},
+		{
+			"weight": 1.0,
+			"key": "displaydelight:vegetable_soup"
+		}
+	]
+}

@@ -1,0 +1,60 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:bomb_whistle"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:disintegration_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:gravitational_implosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:h_bomb_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:missile_explosion_close"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:missile_explosion_far"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:missile_explosion_huge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:missile_explosion_small"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:nuke_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:prototype_shell_detonation"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:rocket_fly"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:rocket_launch"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:singularity_explosion"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:vortex_tornado"
+		}
+	]
+}

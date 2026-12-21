@@ -1,0 +1,76 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.envelope.break"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.envelope.hit"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.envelope.place"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.hot_air_burner.head"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.hot_air_burner.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.levitite.break"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.levitite.place"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.propeller_bearing.large_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.propeller_bearing.small_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.steam_vent.close"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.steam_vent.head"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.steam_vent.idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:block.steam_vent.open"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:entity.gust"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:fluid.levitite_blend.crystallize"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:fluid.levitite_blend.empty"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:fluid.levitite_blend.fill"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeronautics:item.cloud_skipper_transform"
+		}
+	]
+}

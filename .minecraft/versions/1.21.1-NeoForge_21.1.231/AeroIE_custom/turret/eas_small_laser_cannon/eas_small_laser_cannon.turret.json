@@ -1,0 +1,356 @@
+{
+  "formatVersion": 1,
+  "id": "eas_small_laser_cannon",
+  "componentId": "aeroie_custom:47072702-4382-54eb-9c52-29d4bbbda685",
+  "deviceType": "turret",
+  "name": "EAS 小型激光炮",
+  "description": "Original EAS NBT block geometry, OBJ assembly at 1:1 scale.",
+  "assetSource": "obj",
+  "geckoModel": "",
+  "geckoTexture": "",
+  "turretType": "turret",
+  "placementOriginBone": "",
+  "crafting": {
+    "iconPng": "",
+    "iconName": "",
+    "ingredients": [
+      {
+        "item": "minecraft:iron_ingot",
+        "count": 1
+      }
+    ]
+  },
+  "hudShortName": "S-LAS",
+  "fireCooldownTicks": 40,
+  "firepointIntervalTicks": 1,
+  "rotationSpeedDegreesPerTick": 3.5,
+  "weaponType": "energy",
+  "firepointCount": 1,
+  "flamepointCount": 0,
+  "trailpointCount": 0,
+  "fireSound": "",
+  "workSound": "",
+  "fireAnimation": "",
+  "fireAnimationName": "",
+  "energyPerTick": 8,
+  "laserColor": -6365697,
+  "laserRadius": 0.14,
+  "ammoItemId": "vsie:electro_magnet_shell",
+  "projectileScale": 0.72,
+  "projectileDamage": 16,
+  "projectileExplosionRadius": 0,
+  "projectileBallisticsRevision": 1,
+  "projectileLifetimeTicks": 60,
+  "projectileSpeedBlocksPerSecond": 800,
+  "projectilePenetrationSeconds": 0,
+  "projectileFx": {
+    "fx": "",
+    "scale": 0.65,
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "projectileModel": {
+    "source": "default",
+    "resourceType": "decoration",
+    "name": "",
+    "assetSource": "obj",
+    "geckoModel": "",
+    "geckoTexture": "",
+    "bones": [],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bones": [
+    {
+      "id": "root",
+      "parent": "",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        2.5,
+        0.5,
+        4.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "turret",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        2.5,
+        1.5,
+        4.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "cannon",
+      "parent": "turret",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        2.5,
+        3.5,
+        7.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "long_cannon",
+      "parent": "cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base_mesh",
+      "parent": "root",
+      "model": "eas_small_laser_cannon_base/eas_small_laser_cannon_base.obj",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "housing_mesh",
+      "parent": "turret",
+      "model": "eas_small_laser_cannon_housing/eas_small_laser_cannon_housing.obj",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "barrel_1_mesh",
+      "parent": "long_cannon",
+      "model": "eas_small_laser_cannon_barrel_1/eas_small_laser_cannon_barrel_1.obj",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "firepoint1",
+      "parent": "long_cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        2.5,
+        3.5,
+        13.02
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "eas_custom/eas_small_laser_cannon_muzzle",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

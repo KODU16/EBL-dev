@@ -1,0 +1,49 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": 13762304,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "bountifulfares:acidic"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 15326946,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "bountifulfares:ebullience"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 16766095,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "bountifulfares:enrichment"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 16730905,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "bountifulfares:restoration"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": 6233816,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "bountifulfares:stupor"
+		}
+	]
+}

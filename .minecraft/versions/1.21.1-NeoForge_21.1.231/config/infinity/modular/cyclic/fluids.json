@@ -1,0 +1,46 @@
+{
+	"elements": [
+		{
+			"data": {
+				"fluidName": "cyclic:biomass"
+			},
+			"weight": 1.0,
+			"key": "cyclic:biomass_block"
+		},
+		{
+			"data": {
+				"fluidName": "cyclic:honey"
+			},
+			"weight": 1.0,
+			"key": "cyclic:honey_block"
+		},
+		{
+			"data": {
+				"fluidName": "cyclic:magma"
+			},
+			"weight": 1.0,
+			"key": "cyclic:magma_block"
+		},
+		{
+			"data": {
+				"fluidName": "cyclic:slime"
+			},
+			"weight": 1.0,
+			"key": "cyclic:slime_block"
+		},
+		{
+			"data": {
+				"fluidName": "cyclic:wax"
+			},
+			"weight": 1.0,
+			"key": "cyclic:wax_block"
+		},
+		{
+			"data": {
+				"fluidName": "cyclic:xpjuice"
+			},
+			"weight": 1.0,
+			"key": "cyclic:xpjuice_block"
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "dungeonsdelight:blocks/stained_scrap_railing"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "dungeonsdelight:blocks/wormwood_pickets"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "dungeonsdelight:blocks/wormwood_trellis"
+		}
+	]
+}

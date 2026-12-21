@@ -1,0 +1,398 @@
+{
+  "formatVersion": 1,
+  "deviceType": "turret",
+  "id": "double_turret",
+  "name": "Custom Turret",
+  "hudShortName": "TURRET",
+  "geckoModel": "double_turret/double_turret.geo.json",
+  "assetSource": "obj",
+  "geckoTexture": "",
+  "turretType": "turret",
+  "fireAnimation": "",
+  "fireAnimationName": "",
+  "fireCooldownTicks": 15,
+  "rotationSpeedDegreesPerTick": 2,
+  "weaponType": "projectile",
+  "firepointCount": 2,
+  "flamepointCount": 0,
+  "trailpointCount": 0,
+  "energyPerTick": 1,
+  "laserColor": -10040065,
+  "laserRadius": 0.25,
+  "ammoItemId": "minecraft:arrow",
+  "projectileScale": 1,
+  "projectileDamage": 15,
+  "projectileExplosionRadius": 0,
+  "projectileLifetimeTicks": 100,
+  "projectileSpeedBlocksPerSecond": 600,
+  "projectileFx": {
+    "fx": "custom_double_frost_wake",
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "firepointIntervalTicks": 1,
+  "thrusterThrust": 20000,
+  "thrusterFuelMbPerTickPerPercent": 1,
+  "thrusterFuel": "#aeroie:fuel",
+  "flameSegments": 8,
+  "flameRadius": 0.5,
+  "flameColor": -13391105,
+  "trailRadius": 0.25,
+  "trailColor": -1436103425,
+  "bones": [
+    {
+      "id": "root",
+      "parent": "",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        5.5,
+        0,
+        4.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "turret",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        5.5,
+        0,
+        4.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "cannon",
+      "parent": "turret",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        5.5,
+        5.5,
+        6.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "long_cannon",
+      "parent": "cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "firepoint1",
+      "parent": "long_cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        6.5,
+        5,
+        19
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "custom_double_frost_fire",
+        "scale": 1,
+        "rotation": [
+          90,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "bone_1",
+      "parent": "root",
+      "model": "double_turret_mount/double_turret_mount.obj",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        5.5,
+        1,
+        4.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "bone_2",
+      "parent": "turret",
+      "model": "double_turret_cannon/double_turret_cannon.obj",
+      "texture": "",
+      "position": [
+        2,
+        2,
+        -1
+      ],
+      "pivot": [
+        3.5,
+        2.5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "barrel_1",
+      "parent": "cannon",
+      "model": "double_cannon_barrel/double_cannon_barrel.obj",
+      "texture": "",
+      "position": [
+        4,
+        4.5,
+        6
+      ],
+      "pivot": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "barrel_2",
+      "parent": "cannon",
+      "model": "double_cannon_barrel/double_cannon_barrel.obj",
+      "texture": "",
+      "position": [
+        6,
+        4.5,
+        6
+      ],
+      "pivot": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "firepoint2",
+      "parent": "long_cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        4.5,
+        5,
+        19
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "custom_double_frost_fire",
+        "scale": 1,
+        "rotation": [
+          90,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

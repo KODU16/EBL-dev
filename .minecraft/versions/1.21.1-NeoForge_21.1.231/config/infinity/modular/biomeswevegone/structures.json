@@ -1,0 +1,235 @@
+{
+	"elements": [
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "biomeswevegone:abandoned_prairie_house"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:abandoned_prairie_house"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+					"monster": {
+						"bounding_box": "full",
+						"spawns": [
+							{
+								"weight": 25,
+								"minCount": 2,
+								"type": "minecraft:vindicator",
+								"maxCount": 4
+							}
+						]
+					}
+				},
+				"step": "surface_structures",
+				"id": "biomeswevegone:aspen_manor_1"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:aspen_manor_1"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+					"monster": {
+						"bounding_box": "full",
+						"spawns": [
+							{
+								"weight": 25,
+								"minCount": 2,
+								"type": "minecraft:vindicator",
+								"maxCount": 4
+							}
+						]
+					}
+				},
+				"step": "surface_structures",
+				"id": "biomeswevegone:aspen_manor_2"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:aspen_manor_2"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "biomeswevegone:bog_trial"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:bog_trial"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "raw_generation",
+				"id": "biomeswevegone:dripstone_arch"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:dripstone_arch"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "raw_generation",
+				"id": "biomeswevegone:ironwood_gour_plateau"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:ironwood_gour_plateau"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+					"water_ambient": {
+						"bounding_box": "piece",
+						"spawns": [
+							{
+								"weight": 5,
+								"minCount": 4,
+								"type": "minecraft:salmon",
+								"maxCount": 10
+							}
+						]
+					}
+				},
+				"step": "raw_generation",
+				"id": "biomeswevegone:large_cold_lake"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:large_cold_lake"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "raw_generation",
+				"id": "biomeswevegone:lush_arch"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:lush_arch"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "biomeswevegone:prairie_house"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:prairie_house"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "raw_generation",
+				"id": "biomeswevegone:red_rock_arch"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:red_rock_arch"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "biomeswevegone:rugged_fossil"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:rugged_fossil"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"step": "raw_generation",
+				"id": "biomeswevegone:sharpened_rock"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:sharpened_rock"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "biomeswevegone:village/forgotten"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:village/forgotten"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "biomeswevegone:village/pumpkin_patch"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:village/pumpkin_patch"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "biomeswevegone:village/red_rock"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:village/red_rock"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "biomeswevegone:village/salem"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:village/salem"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "biomeswevegone:village/skyris"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:village/skyris"
+		},
+		{
+			"data": {
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"step": "surface_structures",
+				"id": "biomeswevegone:village/swamp"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:village/swamp"
+		}
+	]
+}

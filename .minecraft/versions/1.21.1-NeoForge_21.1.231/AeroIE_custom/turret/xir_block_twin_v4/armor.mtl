@@ -1,0 +1,21 @@
+newmtl dark
+Kd 1 1 1
+map_Kd dark.png
+
+newmtl gray
+Kd 1 1 1
+map_Kd gray.png
+
+newmtl light
+Kd 1 1 1
+map_Kd light.png
+
+newmtl red
+Kd 1 1 1
+map_Kd red.png
+
+newmtl lamp
+# aeroie_emissive true
+Kd 1 1 1
+map_Kd lamp.png
+

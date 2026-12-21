@@ -1,0 +1,704 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/ap_shell_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/ap_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/ap_shell_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/ap_shell_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/ap_shell_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/ap_shot_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/ap_shot_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/ap_shot_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/ap_shot_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/ap_shot_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/bag_of_grapeshot_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/bag_of_grapeshot_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/bag_of_grapeshot_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/bag_of_grapeshot_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/bag_of_grapeshot_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/bunker_buster_shell_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/bunker_buster_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/bunker_buster_shell_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/bunker_buster_shell_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/bunker_buster_shell_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/cluster_shell_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/cluster_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/cluster_shell_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/cluster_shell_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/cluster_shell_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/disintegration_shell_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/disintegration_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/disintegration_shell_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/disintegration_shell_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/disintegration_shell_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/drop_mortar_shell_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/drop_mortar_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/drop_mortar_shell_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/drop_mortar_shell_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/drop_mortar_shell_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/gravitational_shell_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/gravitational_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/gravitational_shell_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/gravitational_shell_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/gravitational_shell_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/guided_nose_cone"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/h_bomb_mini_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/h_bomb_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/he_shell_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/he_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/he_shell_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/he_shell_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/he_shell_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/missile_mount"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/mortar_stone_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/mortar_stone_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/mortar_stone_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/mortar_stone_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/mortar_stone_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/nose_cone_steel"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/nuke_shell"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/nuke_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/plasma_shell_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/plasma_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/plasma_shell_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/plasma_shell_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/plasma_shell_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/powder_charge_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/powder_charge_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/powder_charge_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/powder_charge_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/powder_charge_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/rocket_base"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/rocket_breech"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/rocket_fuselage"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/shell_holder_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/shell_holder_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/shell_holder_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/shell_holder_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/shell_holder_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/shrapnel_shell_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/shrapnel_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/shrapnel_shell_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/shrapnel_shell_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/shrapnel_shell_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/singularity_shell_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/singularity_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/singularity_shell_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/singularity_shell_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/singularity_shell_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/smoke_shell_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/smoke_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/smoke_shell_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/smoke_shell_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/smoke_shell_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/solid_shot_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/solid_shot_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/solid_shot_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/solid_shot_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/solid_shot_mk5"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/vortex_shell_mk1"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/vortex_shell_mk2"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/vortex_shell_mk3"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/vortex_shell_mk4"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "cbc_enhanced_shells:blocks/vortex_shell_mk5"
+		}
+	]
+}

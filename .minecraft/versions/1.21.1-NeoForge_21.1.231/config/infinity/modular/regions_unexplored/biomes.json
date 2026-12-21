@@ -1,0 +1,550 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Color": 6028091
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:alpha_grove"
+		},
+		{
+			"data": {
+				"Color": -10118056
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:ancient_delta"
+		},
+		{
+			"data": {
+				"Color": 10387789
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:arid_mountains"
+		},
+		{
+			"data": {
+				"Color": 15326658
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:ashen_woodland"
+		},
+		{
+			"data": {
+				"Color": 9877306
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:autumnal_maple_forest"
+		},
+		{
+			"data": {
+				"Color": 11140963
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:bamboo_forest"
+		},
+		{
+			"data": {
+				"Color": -6636971
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:baobab_savanna"
+		},
+		{
+			"data": {
+				"Color": 7844173
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:barley_fields"
+		},
+		{
+			"data": {
+				"Color": -9333940
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:bayou"
+		},
+		{
+			"data": {
+				"Color": -11093361
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:bioshroom_caves"
+		},
+		{
+			"data": {
+				"Color": 5463027
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:blackstone_basin"
+		},
+		{
+			"data": {
+				"Color": 4347179
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:blackwood_taiga"
+		},
+		{
+			"data": {
+				"Color": 8103502
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:boreal_taiga"
+		},
+		{
+			"data": {
+				"Color": -8414642
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:chalk_cliffs"
+		},
+		{
+			"data": {
+				"Color": 10732899
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:clover_plains"
+		},
+		{
+			"data": {
+				"Color": 6854744
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:cold_boreal_taiga"
+		},
+		{
+			"data": {
+				"Color": 5614468
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:cold_deciduous_forest"
+		},
+		{
+			"data": {
+				"Color": -5718172
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:cold_river"
+		},
+		{
+			"data": {
+				"Color": -10244566
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:deciduous_forest"
+		},
+		{
+			"data": {
+				"Color": -5060484
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:dry_bushland"
+		},
+		{
+			"data": {
+				"Color": 8828203
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:eucalyptus_forest"
+		},
+		{
+			"data": {
+				"Color": 8754506
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:fen"
+		},
+		{
+			"data": {
+				"Color": 6141763
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:flower_fields"
+		},
+		{
+			"data": {
+				"Color": 6854744
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:frozen_pine_taiga"
+		},
+		{
+			"data": {
+				"Color": 11569232
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:frozen_tundra"
+		},
+		{
+			"data": {
+				"Color": 10667597
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:fungal_fen"
+		},
+		{
+			"data": {
+				"Color": 12058781
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:glistering_meadow"
+		},
+		{
+			"data": {
+				"Color": 12562512
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:golden_boreal_taiga"
+		},
+		{
+			"data": {
+				"Color": 9617236
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:grassland"
+		},
+		{
+			"data": {
+				"Color": -8933043
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:grassy_beach"
+		},
+		{
+			"data": {
+				"Color": -8673714
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:gravel_beach"
+		},
+		{
+			"data": {
+				"Color": 8501866
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:highland_fields"
+		},
+		{
+			"data": {
+				"Color": -8275350
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:hyacinth_deeps"
+		},
+		{
+			"data": {
+				"Color": 6863471
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:icy_heights"
+		},
+		{
+			"data": {
+				"Color": 7295817
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:infernal_holt"
+		},
+		{
+			"data": {
+				"Color": -8949914
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:inferno"
+		},
+		{
+			"data": {
+				"Color": -8409523
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:joshua_desert"
+		},
+		{
+			"data": {
+				"Color": 8437033
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:magnolia_woodland"
+		},
+		{
+			"data": {
+				"Color": 6462505
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:maple_forest"
+		},
+		{
+			"data": {
+				"Color": 8438124
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:marsh"
+		},
+		{
+			"data": {
+				"Color": 11381503
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:mauve_hills"
+		},
+		{
+			"data": {
+				"Color": 7702086
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:mountains"
+		},
+		{
+			"data": {
+				"Color": -7159980
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:muddy_river"
+		},
+		{
+			"data": {
+				"Color": 10717988
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:mycotoxic_undergrowth"
+		},
+		{
+			"data": {
+				"Color": -9333940
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:old_growth_bayou"
+		},
+		{
+			"data": {
+				"Color": 8103502
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:old_growth_boreal_taiga"
+		},
+		{
+			"data": {
+				"Color": -10244566
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:old_growth_forest"
+		},
+		{
+			"data": {
+				"Color": 12562512
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:old_growth_golden_boreal_taiga"
+		},
+		{
+			"data": {
+				"Color": 10669160
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:orchard"
+		},
+		{
+			"data": {
+				"Color": -8016810
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:outback"
+		},
+		{
+			"data": {
+				"Color": 7702086
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:pine_slopes"
+		},
+		{
+			"data": {
+				"Color": 7702086
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:pine_taiga"
+		},
+		{
+			"data": {
+				"Color": 7578936
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:poppy_fields"
+		},
+		{
+			"data": {
+				"Color": 7844173
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:prairie"
+		},
+		{
+			"data": {
+				"Color": -16737793
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:prismachasm"
+		},
+		{
+			"data": {
+				"Color": 9877306
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:pumpkin_fields"
+		},
+		{
+			"data": {
+				"Color": -11032271
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:rainforest"
+		},
+		{
+			"data": {
+				"Color": 10623252
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:redstone_abyss"
+		},
+		{
+			"data": {
+				"Color": -6044317
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:redstone_caves"
+		},
+		{
+			"data": {
+				"Color": 8295737
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:redwoods"
+		},
+		{
+			"data": {
+				"Color": 11381503
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:rocky_meadow"
+		},
+		{
+			"data": {
+				"Color": -11617740
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:rocky_reef"
+		},
+		{
+			"data": {
+				"Color": -6836695
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:saguaro_desert"
+		},
+		{
+			"data": {
+				"Color": -8949914
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:scorching_caves"
+		},
+		{
+			"data": {
+				"Color": -8999081
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:shrubland"
+		},
+		{
+			"data": {
+				"Color": 8960834
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:silver_birch_forest"
+		},
+		{
+			"data": {
+				"Color": -11032271
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:sparse_rainforest"
+		},
+		{
+			"data": {
+				"Color": 8295737
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:sparse_redwoods"
+		},
+		{
+			"data": {
+				"Color": 5679714
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:spires"
+		},
+		{
+			"data": {
+				"Color": -5589135
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:steppe"
+		},
+		{
+			"data": {
+				"Color": 7054415
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:temperate_grove"
+		},
+		{
+			"data": {
+				"Color": 9415008
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:towering_cliffs"
+		},
+		{
+			"data": {
+				"Color": 4237620
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:tropical_river"
+		},
+		{
+			"data": {
+				"Color": -11617740
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:tropics"
+		},
+		{
+			"data": {
+				"Color": 11569232
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:tundra"
+		},
+		{
+			"data": {
+				"Color": 7778144
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:willow_forest"
+		},
+		{
+			"data": {
+				"Color": 7054415
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:windswept_maple_forest"
+		},
+		{
+			"data": {
+				"Color": 11381503
+			},
+			"weight": 1.0,
+			"key": "regions_unexplored:wisteria_grove"
+		}
+	]
+}

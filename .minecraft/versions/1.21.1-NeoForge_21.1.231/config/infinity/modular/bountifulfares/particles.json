@@ -1,0 +1,20 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:fermented_bubble"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:flour_cloud"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:golden_petal"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:prismarine_blossom"
+		}
+	]
+}

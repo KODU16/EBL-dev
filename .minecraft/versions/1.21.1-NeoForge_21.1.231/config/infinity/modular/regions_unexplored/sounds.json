@@ -1,0 +1,156 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.button_click_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.button_click_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.door_close"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.door_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.fence_gate_close"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.fence_gate_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.hanging_sign_place"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.hanging_sign_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.place"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.pressure_plate_click_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.pressure_plate_click_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.trapdoor_close"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.baobab.trapdoor_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.leaf_litter.break"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.leaf_litter.fall"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.leaf_litter.hit"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.leaf_litter.place"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.leaf_litter.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.button_click_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.button_click_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.door_close"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.door_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.fence_gate_close"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.fence_gate_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.hanging_sign_place"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.hanging_sign_step"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.place"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.pressure_plate_click_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.pressure_plate_click_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.step"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.trapdoor_close"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.redwood.trapdoor_open"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.tall_grass.break"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.tall_grass.fall"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.tall_grass.hit"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.tall_grass.place"
+		},
+		{
+			"weight": 1.0,
+			"key": "regions_unexplored:block.tall_grass.step"
+		}
+	]
+}

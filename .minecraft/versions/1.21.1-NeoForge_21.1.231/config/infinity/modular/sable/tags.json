@@ -1,0 +1,76 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "sable:always_chunk_rendering"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:bouncy"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:diode"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:end_stones"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:fragile"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:frictive"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:half_volume"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:heavy"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:light"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:normal"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:normal_slabs"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:pistons"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:quarter_volume"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:silent_assembly_removal"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:slippery"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:super_heavy"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:super_light"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable:weightless"
+		}
+	]
+}

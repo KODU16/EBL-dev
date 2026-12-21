@@ -1,0 +1,52 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:honk"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:power_wrench"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:spring_tool"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:suspension_creak"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:track_ambient_ground_1"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:track_ambient_ground_2"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:track_ambient_sprocket"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:track_ground_slip"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:wheel_ambient_ground_1"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:wheel_ambient_ground_2"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:wheel_ground_slip"
+		},
+		{
+			"weight": 1.0,
+			"key": "aero_no_horizon:wheel_rocktoss"
+		}
+	]
+}

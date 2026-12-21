@@ -1,0 +1,57 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "24D867C131615886"
+	group: "15A3412989798A51"
+	id: "24D867C131615886"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "45948C73894D5A70"
+			tasks: [{
+				id: "01A75CF144B4A1D6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6332B5535F23BDB6"
+			tasks: [{
+				id: "44C1F7932078A22C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "285EE9C6058F2ACA"
+			tasks: [{
+				id: "276F40E1818FD668"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			id: "6CA2325BC0C443EA"
+			tasks: [{
+				id: "75CC7E7EEEB3C736"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "3F22455D8E30F64D"
+			tasks: [{
+				id: "271B600C7B5EABDA"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+	]
+}

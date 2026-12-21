@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "repo": "hankcs/HanLP",
+      "commit": "dadd5c76a53eb05cc84720628b89e4a334d5d753",
+      "file": "data/dictionary/CoreNatureDictionary.mini.txt",
+      "sha256": "56563e53543ca80af5e9d39129dcd08915a04f31abd7d6377cd7dee6e4648324",
+      "license": "Apache-2.0"
+    },
+    {
+      "repo": "fxsjy/jieba",
+      "commit": "67fa2e36e72f69d9134b8a1037b83fbb070b9775",
+      "license": "MIT",
+      "url": "https://github.com/fxsjy/jieba"
+    }
+  ],
+  "normalization": "OpenCC t2s, opencc-python-reimplemented 0.1.7; deduplicate within each pool; exactly two CJK characters",
+  "selection": "HanLP POS is the entry criterion, jieba frequency is a secondary ranking. Seeded frequency-band sampling for nouns/verbs. Adverbials include 330 manner expressions, 480 adverbs, 190 temporal words before forced seed adjustments.",
+  "counts": {
+    "subjects": 1000,
+    "adverbials": 1000,
+    "verbs": 1000,
+    "objects": 1000
+  },
+  "combinations": 1000000000000,
+  "sha256": "da0dfa029236356d6e94f387e950bdc0d33bcf86333e7d96ed79cfb4ac2e5c33",
+  "semantic_policy": "Independent selection, no topic restriction or verb-object matching; lexical words do not guarantee semantic plausibility.",
+  "manual_review": "Source/POS filters and sample review only; 4000 entries have not each been manually lexicographically verified."
+}

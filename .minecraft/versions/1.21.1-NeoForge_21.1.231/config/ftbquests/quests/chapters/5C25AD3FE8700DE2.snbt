@@ -1,0 +1,265 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "5C25AD3FE8700DE2"
+	group: "5B9B85CD9272A2F8"
+	id: "5C25AD3FE8700DE2"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "14CD872CA0D5B0D6"
+			rewards: [{
+				id: "30E8EBEAF8FA3CAA"
+				item: {
+					count: 1
+					id: "gtceu:diamond_hammer"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "325AE692EEB3C8BC"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/bronze)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "327FBD81C1BF1BA5"
+					item: { count: 1, id: "gtceu:bronze_plate" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14CD872CA0D5B0D6"]
+			id: "368445035C1CD518"
+			rewards: [{
+				id: "447C2E13CE22C0CB"
+				item: {
+					count: 1
+					id: "kaleidoscope_chinesefood:twice_cooked_pork"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2E1D6F154AA06012"
+					item: { count: 1, id: "gtceu:lp_steam_solid_boiler" }
+					type: "item"
+				}
+				{
+					id: "470397373672FA7B"
+					item: { count: 1, id: "gtceu:hp_steam_solid_boiler" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D57AAA8F8428C5E"]
+			id: "7902BB7DEB9C2F11"
+			rewards: [{
+				id: "78F033653B0DB9FC"
+				item: {
+					count: 1
+					id: "kitchenkarrot:popacorn"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "09FCCB8BF61F0D62"
+					item: { count: 1, id: "gtceu:lp_steam_extractor" }
+					type: "item"
+				}
+				{
+					id: "5427A5673738D64A"
+					item: { count: 1, id: "gtceu:hp_steam_extractor" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "25D8986E83454A05"
+					item: { count: 1, id: "gtceu:raw_rubber_dust" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["368445035C1CD518"]
+			id: "7D57AAA8F8428C5E"
+			rewards: [{
+				id: "00443024B8C712F1"
+				item: {
+					count: 1
+					id: "gtceu:steam_bucket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2D8F5276FA98C758"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(gtceu:crafting_tools/wrench)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["105F883BF15EFE4F"]
+			id: "2131BBD5870E9DF4"
+			tasks: [{
+				id: "6C397A81AE3B5846"
+				item: { count: 1, id: "gtceu:ulv_machine_hull" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7D57AAA8F8428C5E"
+				"21C664BD704770CF"
+			]
+			id: "105F883BF15EFE4F"
+			rewards: [{
+				id: "1E425392F6F508B3"
+				item: {
+					count: 1
+					id: "farmersdelight:mixed_salad"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "039C3FF8AE925CAA"
+					item: { count: 1, id: "gtceu:lp_steam_alloy_smelter" }
+					type: "item"
+				}
+				{
+					id: "61F7DAA25BB51E11"
+					item: { count: 1, id: "gtceu:hp_steam_alloy_smelter" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "703507AE7F436690"
+					item: { count: 1, id: "gtceu:red_alloy_ingot" }
+					type: "item"
+				}
+				{
+					id: "01C1BD9A375E6BD6"
+					item: { count: 1, id: "gtceu:rubber_ingot" }
+					type: "item"
+				}
+				{
+					id: "06F8E498067741E9"
+					item: { count: 1, id: "gtceu:plate_casting_mold" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1C17FC905A74255C"]
+			id: "12FFB077BECC35EB"
+			rewards: [{
+				id: "5337DCAE21170450"
+				item: {
+					count: 1
+					id: "kaleidoscope_chinesefood:salted_egg"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6E000F5C2A80E200"
+					item: { count: 1, id: "gtceu:lp_steam_compressor" }
+					type: "item"
+				}
+				{
+					id: "736AC23CBAD9E622"
+					item: { count: 1, id: "gtceu:hp_steam_compressor" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "078708BA6B68DC2F"
+					item: { count: 1, id: "gtceu:wood_plate" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7D57AAA8F8428C5E"]
+			id: "1C17FC905A74255C"
+			rewards: [{
+				id: "2EE2AAEFAB180696"
+				item: {
+					components: {
+						"ftbquests:missing_item": "bountifulfares:mushroom_stuffed_potato"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1AFF4F6DB8BD3435"
+					item: { count: 1, id: "gtceu:lp_steam_macerator" }
+					type: "item"
+				}
+				{
+					id: "3C55E5F6794795CD"
+					item: { count: 1, id: "gtceu:hp_steam_macerator" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2BA91A972D816394"
+					item: { count: 1, id: "gtceu:wood_dust" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["12FFB077BECC35EB"]
+			id: "21C664BD704770CF"
+			rewards: [{
+				id: "4B611BA9C07D0286"
+				item: {
+					count: 1
+					id: "kaleidoscope_chinesefood:hk_milk_tea"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "60D4B4FAE54237C5"
+					item: { count: 1, id: "gtceu:primitive_blast_furnace" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "56E0697439149C01"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+	]
+}

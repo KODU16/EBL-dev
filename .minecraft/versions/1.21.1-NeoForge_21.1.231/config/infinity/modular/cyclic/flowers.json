@@ -1,0 +1,20 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "cyclic:flower_absalon_tulip"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:flower_cyan"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:flower_lime_carnation"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:flower_purple_tulip"
+		}
+	]
+}

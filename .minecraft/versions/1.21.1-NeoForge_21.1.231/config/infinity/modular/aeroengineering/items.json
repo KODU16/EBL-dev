@@ -1,0 +1,176 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:adjustable_copycat_sail"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:adjustable_copycat_sail_bottom"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:adjustable_copycat_sail_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:adjustable_copycat_symmetric_sail"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:adjustable_copycat_symmetric_sail_bottom"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:adjustable_copycat_symmetric_sail_top"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:air_to_air_missile"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:airborne_radar"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:airflow_engine_afterburner"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:airflow_nozzle"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:aviation_alloy_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:aviation_alloy_sheet"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:aviation_blade"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:aviation_kerosene_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:compressor_component"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:coordinate_form"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:copycat_engine_casing"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:copycat_engine_casing_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:copycat_engine_casing_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:copycat_engine_nozzle"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:copycat_engine_nozzle_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:copycat_engine_nozzle_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_afterburner"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_casing"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_combustor"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_compressor"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_encased_shaft"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_exhaust_cone"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_exhaust_nozzle"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_gearbox"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_monitor_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_propeller"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_turbine"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:hud_display"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:large_engine_fan"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:missile_assembly_station"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:missile_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:netherite_powder"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:propeller_pitch_controller"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:turbine_component"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:vector_bearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:vector_component"
+		}
+	]
+}

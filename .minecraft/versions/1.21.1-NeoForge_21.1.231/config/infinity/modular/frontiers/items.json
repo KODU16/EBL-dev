@@ -1,0 +1,20 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "frontiers:blighted_birch_pickets"
+		},
+		{
+			"weight": 1.0,
+			"key": "frontiers:blighted_birch_trellis"
+		},
+		{
+			"weight": 1.0,
+			"key": "frontiers:eboncork_pickets"
+		},
+		{
+			"weight": 1.0,
+			"key": "frontiers:eboncork_trellis"
+		}
+	]
+}

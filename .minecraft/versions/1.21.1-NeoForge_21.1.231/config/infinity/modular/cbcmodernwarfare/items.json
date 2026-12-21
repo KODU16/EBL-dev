@@ -1,0 +1,580 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:ap_mediumcannon_cartridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:ap_mediumcannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:apds_autocannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:apds_mediumcannon_cartridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:apds_mediumcannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:apds_shot"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:apfsds_mediumcannon_cartridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:apfsds_mediumcannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:aphe_mediumcannon_cartridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:aphe_mediumcannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:bronze_mediumcannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:bronze_mediumcannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:bronze_mediumcannon_falling_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:bronze_mediumcannon_recoil_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:bronze_rotarycannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:bronze_rotarycannon_bearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:bronze_rotarycannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:bronze_rotarycannon_breech_extractor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:built_up_gun_launcher_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:canister_autocannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:canister_mediumcannon_cartridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:canister_mediumcannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:carbon_steel_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:carbon_steel_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:carbon_steel_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:carbon_steel_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:carbon_steel_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:cast_iron_mediumcannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:cast_iron_mediumcannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:cast_iron_mediumcannon_falling_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:cast_iron_mediumcannon_recoil_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:compact_mount"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:composite_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:empty_mediumcannon_cartridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:era_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:era_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:era_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:filled_mediumcannon_cartridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:green_era_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:green_era_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:green_era_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:gun_launcher_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:gun_launcher_chamber"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:gun_launcher_quickfiring_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:gun_launcher_sliding_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:he_autocannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:he_mediumcannon_cartridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:he_mediumcannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:heap_mediumcannon_cartridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:heap_mediumcannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:heap_shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:heavy_recoil_spring"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:hef_mediumcannon_cartridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:hef_mediumcannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:hefrag_shell"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:hvap_autocannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incendiary_tip"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_bronze_mediumcannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_bronze_mediumcannon_recoil_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_bronze_rotarycannon_bearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_bronze_rotarycannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_cast_iron_mediumcannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_cast_iron_mediumcannon_recoil_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_gun_launcher_sliding_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_nethersteel_mediumcannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_nethersteel_mediumcannon_recoil_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_nethersteel_rotarycannon_bearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_nethersteel_rotarycannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_steel_mediumcannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_steel_mediumcannon_recoil_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_steel_rotarycannon_bearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:incomplete_steel_rotarycannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:inert_explosives"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:infrared_seeker_guidance"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:manual_command_guidance"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:mediumcannon_barrel_cast_mould"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:mediumcannon_breech_cast_mould"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:mediumcannon_cartridge_sheet"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:mediumcannon_recoil_barrel_cast_mould"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:molten_carbon_steel_bucket"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:nethersteel_mediumcannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:nethersteel_mediumcannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:nethersteel_mediumcannon_falling_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:nethersteel_mediumcannon_recoil_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:nethersteel_rotarycannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:nethersteel_rotarycannon_bearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:nethersteel_rotarycannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:nethersteel_rotarycannon_breech_extractor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:optical_command_guidance"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:periscope_arc_sight"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:periscope_ring_sight"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:remote_gun_sight"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:rocket_rails"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:rocket_rails_end"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:rotarycannon_ammo_drum"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:rotarycannon_barrel_cast_mould"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:rotarycannon_bearing_cast_mould"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:rotarycannon_breech_cast_mould"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:silicon_ingot"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:silicon_nugget"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:smoke_discharger"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:smoke_discharger_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:smoke_mediumcannon_cartridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:smoke_mediumcannon_round"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:solid_fuel_split_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:solid_fuel_tank"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:solid_fuel_thruster"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:steel_mediumcannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:steel_mediumcannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:steel_mediumcannon_falling_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:steel_mediumcannon_recoil_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:steel_rotaryannon_breech_extractor"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:steel_rotarycannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:steel_rotarycannon_bearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:steel_rotarycannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:tan_era_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:tan_era_slab"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:tan_era_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:torpedo_tube"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_bronze_mediumcannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_bronze_mediumcannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_bronze_mediumcannon_recoil_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_bronze_rotarycannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_bronze_rotarycannon_bearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_bronze_rotarycannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_built_up_gun_launcher_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_cast_iron_mediumcannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_cast_iron_mediumcannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_cast_iron_mediumcannon_recoil_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_gun_launcher_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_gun_launcher_chamber"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_gun_launcher_sliding_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_nethersteel_mediumcannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_nethersteel_mediumcannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_nethersteel_mediumcannon_recoil_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_nethersteel_rotarycannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_nethersteel_rotarycannon_bearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_nethersteel_rotarycannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_steel_mediumcannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_steel_mediumcannon_breech"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_steel_mediumcannon_recoil_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_steel_rotarycannon_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_steel_rotarycannon_bearing"
+		},
+		{
+			"weight": 1.0,
+			"key": "cbcmodernwarfare:unbored_steel_rotarycannon_breech"
+		}
+	]
+}

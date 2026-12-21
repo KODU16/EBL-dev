@@ -1,0 +1,28 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:afterburner"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:afterburning_turbofan_idle"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_shutdown"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:engine_start"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:missile_launch"
+		},
+		{
+			"weight": 1.0,
+			"key": "aeroengineering:turbofan_idle"
+		}
+	]
+}

@@ -1,0 +1,508 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:acorn"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:acorn_oil"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:acorn_wine"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:acorn_wine_base"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:air_compressor"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:bacon_wrapped_potato"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:bamboo_potato"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:beef_grains"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:beef_in_dripleaf"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:beetroot_crepe"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:beetroot_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:bikini_bottom_sub"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:birch_sap"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:birch_sap_chocolate_bar"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:birch_sap_donut"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:brewing_barrel"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:buche_de_noel"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:canned_beef_potato"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:canned_candied_apple"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:canned_cat_food"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:canned_hoglin_confit"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:canned_mutton_pumpkin"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:canned_pork_beetroot"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:canned_sweet_berry_milk"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:carrot_and_carrot"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:carrot_spices"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:carrot_tart"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:cheese_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:cheese_wheel"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:chinese_crepe"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:chocolate_croissant"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:chorus_mousse"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:chorus_oil"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:coaster"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:cocktail"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:cooked_vegan_beef"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:cooked_vegan_mutton"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:cooked_vegan_pork"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:coral_coke"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:creeper_cereal_porridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:crimson_fungi_spring_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:crispy_bread_with_kelp"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:croque_madame"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:curry_udon"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:dandelion_coke"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:dragon_breath_coke"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:drumstick"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:dungeon_pizza"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:dungeon_pizza_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:egg_tart"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:empty_can"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:feast_pizza"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:feast_pizza_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:fine_salt"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:fishermens_delight"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:flower_cake"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:fresh_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:fried_chicken_combo"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:fried_pumpkin_cake"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:fries"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:fruit_cereal_porridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:gem_carrot"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:glow_berry_lager"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:golden_cheese"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:grilled_fish_and_cactus"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:grilled_wheatmeal"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:hi_nrg_brulee"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:honey_brulee"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:ice_cubes"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:iced_melon_lager"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:kelp_soda"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:kelp_with_sunflower_seed"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:knife"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:lava_brulee"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:leafy_fresh_chocolate"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:light_soda"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:lush_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:mead"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:mead_base"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:milk"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:mixed_nuts_mooncake"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:monster_lasagna"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:moss_fried_lamb_cutlets"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:phantom_stew"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:pickled_sea_pickles"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:pillager_pie"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:plate"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:plate_item"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:plate_pieces"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:popacorn"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:raw_beef_in_dripleaf"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:raw_sweet_loaf"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:raw_vegan_beef"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:raw_vegan_mutton"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:raw_vegan_pork"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:rice_cake"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:rock_salt"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:rum"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:rum_base"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:sashimi"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:sea_salt"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:seed_pie"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:shaker"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:shiny_pizza"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:shiny_pizza_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:sirloin_steak"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:slime_mousse"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:small_beef_in_dripleaf"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:small_chorus_mousse"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:small_monster_lasagna"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:small_slime_mousse"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:soothing_tea"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:stone_shore_quiche"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:sunflower_oil"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:sweet_berry_milk"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:sweet_berry_tart"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:sweet_loaf"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:sweet_loaf_slice"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:sweet_roll"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:travelers_salad"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:twisting_soda"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:ultra_super_delicious_cereal_porridge"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:vodka"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:vodka_base"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:water"
+		},
+		{
+			"weight": 1.0,
+			"key": "kitchenkarrot:woodland_tater_puree"
+		}
+	]
+}

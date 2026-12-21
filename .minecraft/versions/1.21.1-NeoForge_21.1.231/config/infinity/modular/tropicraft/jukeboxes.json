@@ -1,0 +1,28 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "tropicraft:buried_treasure"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eastern_isles"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:low_tide"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:summering"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:the_tribe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:trade_winds"
+		}
+	]
+}

@@ -1,0 +1,160 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "gtceu:arc"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:assembler"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:bath"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:boiler"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:centrifuge"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:chainsaw"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:chemical"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:combustion"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:compressor"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:computation"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:cooling"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:cut"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:drill"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:electrolyzer"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:file"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:forge_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:furnace"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:jet_engine"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:macerator"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:metal_pipe"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:miner"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:mixer"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:mortar"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:motor"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:plunger"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:portable_scanner"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:portal_closing"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:portal_opening"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:replicator"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:saw"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:science"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:screwdriver"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:soft_hammer"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:spray_can"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:sus"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:turbine"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:wirecutter"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:wrench"
+		}
+	]
+}

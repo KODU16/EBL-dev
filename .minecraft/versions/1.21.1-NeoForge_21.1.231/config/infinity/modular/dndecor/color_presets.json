@@ -1,0 +1,32 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "dndecor:$_dark_metal_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:$_dark_metal_plating"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:$_large_metal_girder"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:$_sheet_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:$_small_deepslate_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:$_stone_metal"
+		},
+		{
+			"weight": 1.0,
+			"key": "dndecor:$_velvet_block"
+		}
+	]
+}

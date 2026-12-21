@@ -1,0 +1,40 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "gtceu:charcoal_pile_igniter_walls"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:cleanroom_doors"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:cleanroom_floors"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:incorrect_for_duranium_tool"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:incorrect_for_neutronium_tool"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:mineable/pickaxe_or_wire_cutter"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:mineable/pickaxe_or_wrench"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:needs_duranium_tool"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:needs_neutronium_tool"
+		}
+	]
+}

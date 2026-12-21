@@ -1,0 +1,129 @@
+{
+  "formatVersion": 1,
+  "deviceType": "turret",
+  "id": "xir_block_needle_v4",
+  "componentId": "xir:block_needle_v4",
+  "name": "XIR Needle",
+  "hudShortName": "NEEDLE",
+  "assetSource": "obj",
+  "turretType": "turret",
+  "weaponType": "projectile",
+  "ammoItemId": "minecraft:arrow",
+  "firepointCount": 1,
+  "firepointIntervalTicks": 2,
+  "fireCooldownTicks": 16,
+  "rotationSpeedDegreesPerTick": 7,
+  "energyPerTick": 3,
+  "laserColor": -56789,
+  "laserRadius": 0.12,
+  "projectileDamage": 11,
+  "projectileSpeedBlocksPerSecond": 180,
+  "projectileLifetimeTicks": 100,
+  "projectileExplosionRadius": 0.0,
+  "bones": [
+    {
+      "id": "root",
+      "parent": "",
+      "model": "",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "turret",
+      "parent": "root",
+      "model": "",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "cannon",
+      "parent": "turret",
+      "model": "",
+      "pivot": [
+        0,
+        2.0,
+        -2
+      ]
+    },
+    {
+      "id": "long_cannon",
+      "parent": "cannon",
+      "model": "",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "fixed_base",
+      "parent": "root",
+      "model": "xir_block_needle_v4/base.obj",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "yaw_armor",
+      "parent": "turret",
+      "model": "xir_block_needle_v4/carriage.obj",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "barrels",
+      "parent": "long_cannon",
+      "model": "xir_block_needle_v4/gun.obj",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "firepoint1",
+      "parent": "long_cannon",
+      "model": "",
+      "pivot": [
+        0.0,
+        2.0,
+        7.525
+      ],
+      "pointFx": {
+        "fx": "xir_red/red_muzzle",
+        "scale": 0.45
+      }
+    }
+  ],
+  "projectileFx": {
+    "fx": "xir_red/red_wake"
+  },
+  "projectileModel": {
+    "source": "obj",
+    "resourceType": "turret",
+    "name": "XIR Red Bolt",
+    "bones": [
+      {
+        "id": "bolt",
+        "parent": "",
+        "model": "xir_block_needle_v4/bolt.obj",
+        "pivot": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}

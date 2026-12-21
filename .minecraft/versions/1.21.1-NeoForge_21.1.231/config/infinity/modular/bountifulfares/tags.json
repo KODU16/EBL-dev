@@ -1,0 +1,108 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:apple_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:apple_logs"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:ceramic_tiles"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:dyeable_ceramic_blocks"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:felsic_stones"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:golden_apple_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:golden_apple_logs"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:grass_seeds_plantable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:hanging_fruit"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:hoary_logs"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:ignore_particle_tint"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:infused_candles"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:jack_o_straws"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:lemon_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:lemon_logs"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:orange_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:orange_logs"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:palm_logs"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:palm_saplings_plantable_on"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:pickets"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:plum_leaves"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:plum_logs"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:prismarine_propagation_substrate"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:splits_coconuts"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:walnut_logs"
+		},
+		{
+			"weight": 1.0,
+			"key": "bountifulfares:wild_elderberry_placeable_on"
+		}
+	]
+}

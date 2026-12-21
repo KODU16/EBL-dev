@@ -1,0 +1,11 @@
+{
+	"elements": [
+		{
+			"data": {
+				"fluidName": "aeronautics:levitite_blend"
+			},
+			"weight": 1.0,
+			"key": "aeronautics:levitite_blend"
+		}
+	]
+}

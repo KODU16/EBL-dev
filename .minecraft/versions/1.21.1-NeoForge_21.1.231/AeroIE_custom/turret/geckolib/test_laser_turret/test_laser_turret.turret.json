@@ -1,0 +1,3542 @@
+{
+  "formatVersion": 1,
+  "deviceType": "turret",
+  "id": "test_laser_turret",
+  "name": "测试激光炮塔",
+  "crafting": {
+    "iconPng": "",
+    "iconName": "",
+    "ingredients": [
+      {
+        "item": "minecraft:iron_ingot",
+        "count": 1
+      }
+    ]
+  },
+  "hudShortName": "TEST-L",
+  "geckoModel": "geckolib/test_laser_turret/test_laser_turret.geo.json",
+  "assetSource": "geckolib",
+  "geckoTexture": "geckolib/test_laser_turret/test_laser_turret.png",
+  "turretType": "turret",
+  "fireAnimation": "",
+  "fireAnimationName": "",
+  "fireCooldownTicks": 20,
+  "rotationSpeedDegreesPerTick": 5.625,
+  "weaponType": "energy",
+  "firepointCount": 1,
+  "flamepointCount": 0,
+  "trailpointCount": 0,
+  "energyPerTick": 128,
+  "laserColor": -10040065,
+  "laserRadius": 0.125,
+  "ammoItemId": "minecraft:arrow",
+  "projectileScale": 1,
+  "projectileDamage": 15,
+  "projectileExplosionRadius": 0,
+  "projectileLifetimeTicks": 300,
+  "projectileSpeedBlocksPerSecond": 120,
+  "projectileFx": {
+    "fx": "",
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "projectileModel": {
+    "source": "default",
+    "resourceType": "decoration",
+    "name": "",
+    "assetSource": "obj",
+    "geckoModel": "",
+    "geckoTexture": "",
+    "bones": [],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "firepointIntervalTicks": 1,
+  "thrusterThrust": 20000,
+  "thrusterFuelMbPerTickPerPercent": 1,
+  "thrusterFuel": "#aeroie:fuel",
+  "flameSegments": 8,
+  "flameRadius": 0.5,
+  "flameColor": -13391105,
+  "trailRadius": 0.25,
+  "trailColor": -1436103425,
+  "bones": [
+    {
+      "id": "root",
+      "parent": "",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.375,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "foot",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.375,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "foot1",
+      "parent": "foot",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.375,
+        0
+      ],
+      "rotation": [
+        0,
+        -45,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "footPart1",
+      "parent": "foot1",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.375,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "foot3",
+      "parent": "foot",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.375,
+        0
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "footPart3",
+      "parent": "foot3",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.375,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "foot4",
+      "parent": "foot",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.375,
+        0
+      ],
+      "rotation": [
+        0,
+        -45,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "footPart4",
+      "parent": "foot4",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.375,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "foot2",
+      "parent": "foot",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.375,
+        0
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "footPart2",
+      "parent": "foot2",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.375,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.4375,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1",
+      "parent": "base",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.015625,
+        0.375,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_1",
+      "parent": "base1",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.91137625,
+        0.484375,
+        -0.09375
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_2",
+      "parent": "base1_1",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -0.1875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_3",
+      "parent": "base1_2",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -0.5625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_4",
+      "parent": "base1_3",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -0.9375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_5",
+      "parent": "base1_4",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -1.3125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_6",
+      "parent": "base1_5",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -1.6875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_7",
+      "parent": "base1_6",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -2.0625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_8",
+      "parent": "base1_7",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -2.4375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_9",
+      "parent": "base1_8",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -2.8125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_10",
+      "parent": "base1_9",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -3.1875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_11",
+      "parent": "base1_10",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -3.5625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_12",
+      "parent": "base1_11",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -3.9375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_13",
+      "parent": "base1_12",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -4.3125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_14",
+      "parent": "base1_13",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -4.6875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_15",
+      "parent": "base1_14",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -5.0625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base1_16",
+      "parent": "base1_15",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.94262625,
+        0.4375,
+        -5.4375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2",
+      "parent": "base",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        0.140625
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_1",
+      "parent": "base2",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        0.140625
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_2",
+      "parent": "base2_1",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -0.140625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_3",
+      "parent": "base2_2",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -0.421875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_4",
+      "parent": "base2_3",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -0.703125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_5",
+      "parent": "base2_4",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -0.984375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_6",
+      "parent": "base2_5",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -1.265625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_7",
+      "parent": "base2_6",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -1.546875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_8",
+      "parent": "base2_7",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -1.828125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_9",
+      "parent": "base2_8",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -2.109375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_10",
+      "parent": "base2_9",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -2.390625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_11",
+      "parent": "base2_10",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -2.671875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_12",
+      "parent": "base2_11",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -2.953125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_13",
+      "parent": "base2_12",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -3.234375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_14",
+      "parent": "base2_13",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -3.515625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_15",
+      "parent": "base2_14",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -3.796875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_16",
+      "parent": "base2_15",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.706969375,
+        0.84375,
+        -4.078125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base3",
+      "parent": "base",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        0.171875
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_17",
+      "parent": "base3",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        0.171875
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_18",
+      "parent": "base2_17",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -0.109375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_19",
+      "parent": "base2_18",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -0.390625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_20",
+      "parent": "base2_19",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -0.671875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_21",
+      "parent": "base2_20",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -0.953125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_22",
+      "parent": "base2_21",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -1.234375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_23",
+      "parent": "base2_22",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -1.515625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_24",
+      "parent": "base2_23",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -1.796875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_25",
+      "parent": "base2_24",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -2.078125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_26",
+      "parent": "base2_25",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -2.359375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_27",
+      "parent": "base2_26",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -2.640625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_28",
+      "parent": "base2_27",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -2.921875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_29",
+      "parent": "base2_28",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -3.203125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_30",
+      "parent": "base2_29",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -3.484375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_31",
+      "parent": "base2_30",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -3.765625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_32",
+      "parent": "base2_31",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.549865,
+        1.28125,
+        -4.046875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base4",
+      "parent": "base",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5971675,
+        1.34375,
+        0.15625
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_33",
+      "parent": "base4",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        0.15625
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_34",
+      "parent": "base2_33",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -0.125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_35",
+      "parent": "base2_34",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -0.40625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_36",
+      "parent": "base2_35",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -0.6875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_37",
+      "parent": "base2_36",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -0.96875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_38",
+      "parent": "base2_37",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -1.25
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_39",
+      "parent": "base2_38",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -1.53125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_40",
+      "parent": "base2_39",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -1.8125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_41",
+      "parent": "base2_40",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -2.09375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_42",
+      "parent": "base2_41",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -2.375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_43",
+      "parent": "base2_42",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -2.65625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_44",
+      "parent": "base2_43",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -2.9375
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_45",
+      "parent": "base2_44",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -3.21875
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_46",
+      "parent": "base2_45",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -3.5
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_47",
+      "parent": "base2_46",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -3.78125
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base2_48",
+      "parent": "base2_47",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.6284175,
+        1.34375,
+        -4.0625
+      ],
+      "rotation": [
+        0,
+        22.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "base5",
+      "parent": "base",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        1.34375,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "turret",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        1.25,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "part2",
+      "parent": "turret",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.42315625,
+        1.546875,
+        -0.027959375
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "part1",
+      "parent": "turret",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.59391,
+        1.762259375,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "group",
+      "parent": "part1",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.878409375,
+        2.30645375,
+        -0.109375
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "part3",
+      "parent": "turret",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        -0.491185,
+        1.612435,
+        -0.05249875
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "group4",
+      "parent": "part3",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        -0.70541875,
+        2.508620625,
+        0.0625825
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "cannon",
+      "parent": "turret",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        2.17018625,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "main",
+      "parent": "cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.375,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "group8",
+      "parent": "main",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        2.17018625,
+        -1.7125
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "group3",
+      "parent": "main",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        2.17018625,
+        -3.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "group9",
+      "parent": "main",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        2.170185625,
+        -2.775
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mainPart1",
+      "parent": "main",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.3677275,
+        2.681649375,
+        0.84375
+      ],
+      "rotation": [
+        17.5,
+        0,
+        -35
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mainPart5",
+      "parent": "main",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        -0.3677275,
+        2.681649375,
+        0.84375
+      ],
+      "rotation": [
+        17.5,
+        0,
+        35
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mainPart2",
+      "parent": "main",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.3677275,
+        2.681649375,
+        1.03125
+      ],
+      "rotation": [
+        17.5,
+        0,
+        -35
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mainPart6",
+      "parent": "main",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        -0.3677275,
+        2.681649375,
+        1.03125
+      ],
+      "rotation": [
+        17.5,
+        0,
+        35
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mainPart3",
+      "parent": "main",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.3677275,
+        2.681649375,
+        0.65625
+      ],
+      "rotation": [
+        17.5,
+        0,
+        -35
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mainPart4",
+      "parent": "main",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        -0.3677275,
+        2.681649375,
+        0.65625
+      ],
+      "rotation": [
+        17.5,
+        0,
+        35
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "long_cannon",
+      "parent": "cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        2.17018625,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "firepoint1",
+      "parent": "long_cannon",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        2.17018625,
+        -3.15625
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

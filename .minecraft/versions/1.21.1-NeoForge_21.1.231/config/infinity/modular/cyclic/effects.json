@@ -1,0 +1,121 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 7536707,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:antigravity"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 3529591,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:attack_range"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 15066368,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:butter"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 15879087,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:flight"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 4388055,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:frost_walker"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 7536707,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:gravity"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": 2247599,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:magnetic"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 10526912,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:noclip"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 5245312,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:reach_distance"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": 15789279,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:snowwalk"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 13421568,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:stun"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 3381504,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:swimspeed"
+		},
+		{
+			"data": {
+				"Category": "neutral",
+				"Color": 2232417,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "cyclic:waterwalk"
+		}
+	]
+}

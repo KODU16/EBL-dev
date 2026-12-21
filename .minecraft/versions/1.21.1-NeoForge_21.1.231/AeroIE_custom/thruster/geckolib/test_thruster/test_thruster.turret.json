@@ -1,0 +1,217 @@
+{
+  "formatVersion": 1,
+  "deviceType": "thruster",
+  "id": "test_thruster",
+  "name": "测试推进器",
+  "crafting": {
+    "iconPng": "",
+    "iconName": "",
+    "ingredients": [
+      {
+        "item": "minecraft:iron_ingot",
+        "count": 1
+      }
+    ]
+  },
+  "hudShortName": "TEST-T",
+  "geckoModel": "geckolib/test_thruster/test_thruster.geo.json",
+  "assetSource": "geckolib",
+  "geckoTexture": "geckolib/test_thruster/test_thruster.png",
+  "turretType": "turret",
+  "fireAnimation": "",
+  "fireAnimationName": "",
+  "fireCooldownTicks": 20,
+  "rotationSpeedDegreesPerTick": 5.625,
+  "weaponType": "energy",
+  "firepointCount": 0,
+  "flamepointCount": 1,
+  "trailpointCount": 1,
+  "energyPerTick": 5,
+  "laserColor": -10040065,
+  "laserRadius": 0.125,
+  "ammoItemId": "minecraft:arrow",
+  "projectileScale": 1,
+  "projectileDamage": 15,
+  "projectileExplosionRadius": 0,
+  "projectileLifetimeTicks": 300,
+  "projectileSpeedBlocksPerSecond": 120,
+  "projectileFx": {
+    "fx": "",
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "projectileModel": {
+    "source": "default",
+    "resourceType": "decoration",
+    "name": "",
+    "assetSource": "obj",
+    "geckoModel": "",
+    "geckoTexture": "",
+    "bones": [],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "firepointIntervalTicks": 1,
+  "thrusterThrust": 20000,
+  "thrusterFuelMbPerTickPerPercent": 1,
+  "thrusterFuel": "#aeroie:fuel",
+  "flameSegments": 4,
+  "flameRadius": 0.375,
+  "flameColor": -5644289,
+  "trailRadius": 0.375,
+  "trailColor": -1432364801,
+  "bones": [
+    {
+      "id": "root",
+      "parent": "",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "housing",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.5,
+        0
+      ],
+      "rotation": [
+        0,
+        -180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "flamepoint1",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.5,
+        -0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "trailpoint1",
+      "parent": "root",
+      "model": "",
+      "texture": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0.5,
+        -0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pointFx": {
+        "fx": "",
+        "scale": 1,
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

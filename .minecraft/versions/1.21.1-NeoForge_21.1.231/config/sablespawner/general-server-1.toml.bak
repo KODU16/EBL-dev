@@ -1,0 +1,25 @@
+#短时碎片的消失时间（tick），此功能用于清理*断裂碎片*，设置为-1以禁用
+# Default: 2400
+# Range: -1 ~ 72000
+debris_despawn_time = 2400
+#长时碎片的消失时间（tick），此功能用于清理*击沉残骸*，设置为-1以禁用
+# Default: 24000
+# Range: -1 ~ 1728000
+# Wreck retention: 5 minutes at 20 ticks per second.
+long_debris_despawn_time = 6000
+#扫描间隔（tick），每次敌人状态扫描之间的间隔，请勿设置过低！
+# Default: 100
+# Range: 10 ~ 172800
+scan_interval = 100
+#玩家保护时间（tick），击败敌人后玩家的保护时间
+# Default: 1200
+# Range: 10 ~ 172800
+player_protection_time = 1200
+#玩家的出生保护时间（tick），登入服务器或切换维度后的保护时间
+# Default: 2400
+# Range: 10 ~ 172800
+player_spawn_protection_time = 2400
+#蓝图缓存的最大方块数，方块数量超出此值的大型蓝图将不会进入缓存
+# Default: 100000
+# Range: > 10
+blueprint_cache_max_blocks = 100000

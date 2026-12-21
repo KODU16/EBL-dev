@@ -1,0 +1,20 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "sable_schematic_api:blueprint_cannon"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable_schematic_api:blueprint_table"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable_schematic_api:blueprint_tool"
+		},
+		{
+			"weight": 1.0,
+			"key": "sable_schematic_api:survival_blueprint"
+		}
+	]
+}

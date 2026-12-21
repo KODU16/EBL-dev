@@ -1,0 +1,25 @@
+{
+	"elements": [
+		{
+			"data": {
+				"fluidName": "createpropulsion:coral"
+			},
+			"weight": 1.0,
+			"key": "createpropulsion:coral"
+		},
+		{
+			"data": {
+				"fluidName": "createpropulsion:oxidizer"
+			},
+			"weight": 1.0,
+			"key": "createpropulsion:oxidizer"
+		},
+		{
+			"data": {
+				"fluidName": "createpropulsion:turpentine"
+			},
+			"weight": 1.0,
+			"key": "createpropulsion:turpentine"
+		}
+	]
+}

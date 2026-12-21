@@ -1,0 +1,4 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"createbigcannons:delayed_impact_fuze","components":{"createbigcannons:fuze_timer":5}},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,92 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "tropicraft:ashen_laugh"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bongo.high"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bongo.low"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:bongo.medium"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:buried_treasure"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:dolphin"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:eastern_isles"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:frogspit"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:headattack"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:headdeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:headlaughing"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:headmed"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:headpain"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:headshort"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:iggyattack"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:iggydeath"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:iggyliving"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:low_tide"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:page_flip"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:summering"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:the_tribe"
+		},
+		{
+			"weight": 1.0,
+			"key": "tropicraft:trade_winds"
+		}
+	]
+}

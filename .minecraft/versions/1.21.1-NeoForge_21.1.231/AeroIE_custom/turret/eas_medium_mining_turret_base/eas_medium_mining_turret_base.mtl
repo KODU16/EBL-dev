@@ -1,0 +1,10 @@
+newmtl atlas
+Ka 1 1 1
+Kd 1 1 1
+map_Kd eas_medium_mining_turret_base.png
+
+newmtl atlas_emissive
+# aeroie_emissive true
+Ka 1 1 1
+Kd 1 1 1
+map_Kd eas_medium_mining_turret_base.png

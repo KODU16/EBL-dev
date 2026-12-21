@@ -1,0 +1,13 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 7294235,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "casualnessdelight:rotten"
+		}
+	]
+}

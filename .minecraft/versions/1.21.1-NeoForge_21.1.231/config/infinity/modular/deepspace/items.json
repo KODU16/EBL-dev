@@ -1,0 +1,76 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "deepspace:angel_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:jet_helmet"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:jetpack"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:lunar_cobble"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:lunar_soil"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:moonstone"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:moonstone_silicon_ore_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:oxygenator"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:pickle_core_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:pickle_moss_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:pickle_vine_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:raw_silicon"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:rocket_booster"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:selenic_core_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:selenic_fauna_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:selenic_grass_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:selenic_vine_block"
+		},
+		{
+			"weight": 1.0,
+			"key": "deepspace:silicon_crystal"
+		}
+	]
+}

@@ -1,0 +1,24 @@
+#舰队基地核心的默认半径（格）
+# Default: 128
+# Range: > 1
+default_radius = 128
+#半径最小值（格）
+# Default: 16
+# Range: > 1
+min_radius = 16
+#半径最大值（格）
+# Default: 1024
+# Range: > 1
+max_radius = 1024
+#按下 Ctrl 时的半径步进值（格）
+# Default: 8
+# Range: > 1
+radius_step_fine = 8
+#默认的半径步进值（格）
+# Default: 16
+# Range: > 1
+radius_step = 16
+#按下 Shift 时的半径步进值（格）
+# Default: 64
+# Range: > 1
+radius_step_coarse = 64

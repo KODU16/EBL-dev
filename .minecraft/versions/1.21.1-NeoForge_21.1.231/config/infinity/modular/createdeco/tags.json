@@ -1,0 +1,56 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "createdeco:cage_lamps"
+		},
+		{
+			"weight": 1.0,
+			"key": "createdeco:catwalk_stairs"
+		},
+		{
+			"weight": 1.0,
+			"key": "createdeco:catwalks"
+		},
+		{
+			"weight": 1.0,
+			"key": "createdeco:coin_piles"
+		},
+		{
+			"weight": 1.0,
+			"key": "createdeco:decals"
+		},
+		{
+			"weight": 1.0,
+			"key": "createdeco:ladders"
+		},
+		{
+			"weight": 1.0,
+			"key": "createdeco:placards"
+		},
+		{
+			"weight": 1.0,
+			"key": "createdeco:railings"
+		},
+		{
+			"weight": 1.0,
+			"key": "createdeco:shipping_containers"
+		},
+		{
+			"weight": 1.0,
+			"key": "createdeco:support_wedges"
+		},
+		{
+			"weight": 1.0,
+			"key": "createdeco:supports"
+		},
+		{
+			"weight": 1.0,
+			"key": "createdeco:train_hulls"
+		},
+		{
+			"weight": 1.0,
+			"key": "createdeco:weightless"
+		}
+	]
+}

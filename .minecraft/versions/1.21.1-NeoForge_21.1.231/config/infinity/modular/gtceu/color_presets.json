@@ -1,0 +1,24 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "gtceu:$_borderless_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:$_lamp"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:$_large_metal_sheet"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:$_metal_sheet"
+		},
+		{
+			"weight": 1.0,
+			"key": "gtceu:$_studs"
+		}
+	]
+}

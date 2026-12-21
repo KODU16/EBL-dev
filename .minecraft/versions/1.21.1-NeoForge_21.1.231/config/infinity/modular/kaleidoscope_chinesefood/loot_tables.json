@@ -1,0 +1,151 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/bowl_stack"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/corn_ristra"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/couplet"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/firecracker"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/freezer"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/freezer_green"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/freezer_light_blue"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/freezer_light_gray"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/freezer_orange"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/freezer_pink"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/freezer_yellow"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/fu_character"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/golden_apple_platter"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/grass_extra_drops"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/kongming_lantern"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/pickle_jar"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/red_rice_roll"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/sichuan_boiled_fish"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/sichuan_boiled_pork_slices"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/yellow_croaker_soup"
+		},
+		{
+			"data": {
+				"Type": "block"
+			},
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:blocks/yellow_croaker_tofu_soup"
+		}
+	]
+}

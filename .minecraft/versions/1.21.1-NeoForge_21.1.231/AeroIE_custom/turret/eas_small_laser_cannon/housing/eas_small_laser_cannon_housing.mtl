@@ -1,0 +1,9 @@
+newmtl atlas
+Ka 1 1 1
+Kd 1 1 1
+map_Kd eas_small_laser_cannon_housing.png
+newmtl atlas_emissive
+# aeroie_emissive true
+Ka 1 1 1
+Kd 1 1 1
+map_Kd eas_small_laser_cannon_housing.png

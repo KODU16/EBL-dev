@@ -1,0 +1,32 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_green"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_light_blue"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_light_gray"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_orange"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_pink"
+		},
+		{
+			"weight": 1.0,
+			"key": "kaleidoscope_chinesefood:freezer_yellow"
+		}
+	]
+}

@@ -1,0 +1,125 @@
+{
+  "formatVersion": 1,
+  "deviceType": "turret",
+  "id": "xir_block_battery_v2",
+  "componentId": "xir:block_battery_v2",
+  "name": "XIR Battery",
+  "hudShortName": "BATTERY",
+  "assetSource": "obj",
+  "turretType": "heavyturret",
+  "weaponType": "projectile",
+  "ammoItemId": "minecraft:arrow",
+  "firepointCount": 3,
+  "firepointIntervalTicks": 2,
+  "fireCooldownTicks": 44,
+  "rotationSpeedDegreesPerTick": 2.5,
+  "energyPerTick": 80,
+  "laserColor": -52944,
+  "laserRadius": 0.12,
+  "projectileDamage": 24,
+  "projectileSpeedBlocksPerSecond": 260,
+  "projectileLifetimeTicks": 100,
+  "projectileExplosionRadius": 0.0,
+  "bones": [
+    {
+      "id": "root",
+      "parent": "",
+      "model": "",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "turret",
+      "parent": "root",
+      "model": "",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "cannon",
+      "parent": "turret",
+      "model": "",
+      "pivot": [
+        0,
+        1.075,
+        0
+      ]
+    },
+    {
+      "id": "long_cannon",
+      "parent": "cannon",
+      "model": "",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "fixed_base",
+      "parent": "root",
+      "model": "xir_block_battery_v2/base.obj",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "yaw_armor",
+      "parent": "turret",
+      "model": "xir_block_battery_v2/carriage.obj",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "barrels",
+      "parent": "long_cannon",
+      "model": "xir_block_battery_v2/gun.obj",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "firepoint1",
+      "parent": "long_cannon",
+      "model": "",
+      "pivot": [
+        -1.0499999999999998,
+        1.075,
+        4.4
+      ]
+    },
+    {
+      "id": "firepoint2",
+      "parent": "long_cannon",
+      "model": "",
+      "pivot": [
+        0.0,
+        1.075,
+        4.4
+      ]
+    },
+    {
+      "id": "firepoint3",
+      "parent": "long_cannon",
+      "model": "",
+      "pivot": [
+        1.0499999999999998,
+        1.075,
+        4.4
+      ]
+    }
+  ]
+}

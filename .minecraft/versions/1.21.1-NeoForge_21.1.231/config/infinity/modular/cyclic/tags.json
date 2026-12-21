@@ -1,0 +1,16 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "cyclic:ignored/breaker"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:ignored/excavate"
+		},
+		{
+			"weight": 1.0,
+			"key": "cyclic:ignored/miner"
+		}
+	]
+}

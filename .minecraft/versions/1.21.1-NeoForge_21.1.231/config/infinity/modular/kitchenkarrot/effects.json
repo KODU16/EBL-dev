@@ -1,0 +1,40 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 12777212,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kitchenkarrot:disperse"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 9554851,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kitchenkarrot:poison_resistance"
+		},
+		{
+			"data": {
+				"Category": "harmful",
+				"Color": 12750161,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kitchenkarrot:tipsy"
+		},
+		{
+			"data": {
+				"Category": "beneficial",
+				"Color": 4542325,
+				"Instant": false
+			},
+			"weight": 1.0,
+			"key": "kitchenkarrot:wither_resistance"
+		}
+	]
+}

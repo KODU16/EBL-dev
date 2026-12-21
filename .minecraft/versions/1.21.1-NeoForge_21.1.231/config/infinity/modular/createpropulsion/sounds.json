@@ -1,0 +1,28 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:ion_thruster_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:ion_thruster_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:ion_thruster_startup"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:thruster_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:thruster_off"
+		},
+		{
+			"weight": 1.0,
+			"key": "createpropulsion:thruster_startup"
+		}
+	]
+}

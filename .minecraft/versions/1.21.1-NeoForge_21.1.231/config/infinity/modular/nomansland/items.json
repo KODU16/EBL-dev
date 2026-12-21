@@ -1,0 +1,44 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "nomansland:candied_pear"
+		},
+		{
+			"weight": 1.0,
+			"key": "nomansland:maple_mead_bottle"
+		},
+		{
+			"weight": 1.0,
+			"key": "nomansland:maple_pickets"
+		},
+		{
+			"weight": 1.0,
+			"key": "nomansland:maple_trellis"
+		},
+		{
+			"weight": 1.0,
+			"key": "nomansland:pine_pickets"
+		},
+		{
+			"weight": 1.0,
+			"key": "nomansland:pine_trellis"
+		},
+		{
+			"weight": 1.0,
+			"key": "nomansland:walnut_pickets"
+		},
+		{
+			"weight": 1.0,
+			"key": "nomansland:walnut_trellis"
+		},
+		{
+			"weight": 1.0,
+			"key": "nomansland:willow_pickets"
+		},
+		{
+			"weight": 1.0,
+			"key": "nomansland:willow_trellis"
+		}
+	]
+}

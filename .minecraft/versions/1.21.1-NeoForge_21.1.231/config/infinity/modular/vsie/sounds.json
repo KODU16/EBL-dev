@@ -1,0 +1,92 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "vsie:arc_emitter_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:basic_ciws_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:basic_missile_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:basic_thruster_boost"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:basic_thruster_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:basic_vector_thruster_boost"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:basic_vector_thruster_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:bullet_explode1"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:cenix_plasma_cannon_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:electro_magnet_rail_cannon_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:heavy_electromagnet_turret_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:heavy_laser_fire_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:infra_knife_accelerator_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:infra_knife_fire_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:large_thruster_boost"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:large_thruster_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:medium_laser_fire_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:medium_thruster_boost"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:medium_thruster_loop"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:missile_decoupler_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:particle_turret_fire"
+		},
+		{
+			"weight": 1.0,
+			"key": "vsie:small_laser_fire_loop"
+		}
+	]
+}

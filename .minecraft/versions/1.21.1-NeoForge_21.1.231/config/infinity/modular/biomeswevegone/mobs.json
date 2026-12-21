@@ -1,0 +1,18 @@
+{
+	"elements": [
+		{
+			"data": {
+				"Category": "water_creature"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:man_o_war"
+		},
+		{
+			"data": {
+				"Category": "creature"
+			},
+			"weight": 1.0,
+			"key": "biomeswevegone:oddion"
+		}
+	]
+}
